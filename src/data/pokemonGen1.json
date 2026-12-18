@@ -1,0 +1,4411 @@
+[
+  {
+    "id": 1,
+    "nameZh": "妙蛙种子",
+    "nameEn": "Bulbasaur",
+    "genusZh": "种子宝可梦",
+    "flavorTextZh": "背上的种子里储存着营养， 所以即使好几天不吃东西 也可以活得好好的！",
+    "types": [
+      "grass",
+      "poison"
+    ],
+    "captureRate": 45,
+    "baseStats": {
+      "hp": 45,
+      "atk": 49,
+      "def": 49,
+      "spd": 45
+    },
+    "height": 0.7,
+    "weight": 6.9,
+    "isLegendary": false,
+    "rarity": "rare",
+    "familyId": 1,
+    "evolvesTo": [
+      {
+        "id": 2,
+        "candyCost": 25
+      }
+    ],
+    "habitats": [
+      "meadow",
+      "forest"
+    ]
+  },
+  {
+    "id": 2,
+    "nameZh": "妙蛙草",
+    "nameEn": "Ivysaur",
+    "genusZh": "种子宝可梦",
+    "flavorTextZh": "它的花苞会在吸收养分后 长大。当花苞发出香味时， 就预示着它快要开花了。",
+    "types": [
+      "grass",
+      "poison"
+    ],
+    "captureRate": 45,
+    "baseStats": {
+      "hp": 60,
+      "atk": 62,
+      "def": 63,
+      "spd": 60
+    },
+    "height": 1,
+    "weight": 13,
+    "isLegendary": false,
+    "rarity": "epic",
+    "familyId": 1,
+    "evolvesTo": [
+      {
+        "id": 3,
+        "candyCost": 100
+      }
+    ],
+    "habitats": [
+      "meadow",
+      "forest"
+    ]
+  },
+  {
+    "id": 3,
+    "nameZh": "妙蛙花",
+    "nameEn": "Venusaur",
+    "genusZh": "种子宝可梦",
+    "flavorTextZh": "它背上开出的大花 能够吸收太阳光 并将其转换为能量。",
+    "types": [
+      "grass",
+      "poison"
+    ],
+    "captureRate": 45,
+    "baseStats": {
+      "hp": 80,
+      "atk": 82,
+      "def": 83,
+      "spd": 80
+    },
+    "height": 2,
+    "weight": 100,
+    "isLegendary": false,
+    "rarity": "epic",
+    "familyId": 1,
+    "evolvesTo": [],
+    "habitats": [
+      "meadow",
+      "forest"
+    ]
+  },
+  {
+    "id": 4,
+    "nameZh": "小火龙",
+    "nameEn": "Charmander",
+    "genusZh": "蜥蜴宝可梦",
+    "flavorTextZh": "要是把它带到安静的地方， 就能听到它的尾巴燃烧时 发出的微小的声音。",
+    "types": [
+      "fire"
+    ],
+    "captureRate": 45,
+    "baseStats": {
+      "hp": 39,
+      "atk": 52,
+      "def": 43,
+      "spd": 65
+    },
+    "height": 0.6,
+    "weight": 8.5,
+    "isLegendary": false,
+    "rarity": "rare",
+    "familyId": 4,
+    "evolvesTo": [
+      {
+        "id": 5,
+        "candyCost": 25
+      }
+    ],
+    "habitats": [
+      "mountain"
+    ]
+  },
+  {
+    "id": 5,
+    "nameZh": "火恐龙",
+    "nameEn": "Charmeleon",
+    "genusZh": "火焰宝可梦",
+    "flavorTextZh": "在与强敌战斗的过程中， 如果情绪变得兴奋起来， 有时会喷出青白色的烈火。",
+    "types": [
+      "fire"
+    ],
+    "captureRate": 45,
+    "baseStats": {
+      "hp": 58,
+      "atk": 64,
+      "def": 58,
+      "spd": 80
+    },
+    "height": 1.1,
+    "weight": 19,
+    "isLegendary": false,
+    "rarity": "epic",
+    "familyId": 4,
+    "evolvesTo": [
+      {
+        "id": 6,
+        "candyCost": 100
+      }
+    ],
+    "habitats": [
+      "mountain"
+    ]
+  },
+  {
+    "id": 6,
+    "nameZh": "喷火龙",
+    "nameEn": "Charizard",
+    "genusZh": "火焰宝可梦",
+    "flavorTextZh": "从口中喷出灼热的火焰时， 尾巴尖端的红色火焰 会燃烧得更加猛烈。",
+    "types": [
+      "fire",
+      "flying"
+    ],
+    "captureRate": 45,
+    "baseStats": {
+      "hp": 78,
+      "atk": 84,
+      "def": 78,
+      "spd": 100
+    },
+    "height": 1.7,
+    "weight": 90.5,
+    "isLegendary": false,
+    "rarity": "epic",
+    "familyId": 4,
+    "evolvesTo": [],
+    "habitats": [
+      "mountain",
+      "starlight"
+    ]
+  },
+  {
+    "id": 7,
+    "nameZh": "杰尼龟",
+    "nameEn": "Squirtle",
+    "genusZh": "小龟宝可梦",
+    "flavorTextZh": "通过从水面喷水来捕食。 在危急时刻会将四肢 缩入龟壳里保护自己。",
+    "types": [
+      "water"
+    ],
+    "captureRate": 45,
+    "baseStats": {
+      "hp": 44,
+      "atk": 48,
+      "def": 65,
+      "spd": 43
+    },
+    "height": 0.5,
+    "weight": 9,
+    "isLegendary": false,
+    "rarity": "rare",
+    "familyId": 7,
+    "evolvesTo": [
+      {
+        "id": 8,
+        "candyCost": 25
+      }
+    ],
+    "habitats": [
+      "beach"
+    ]
+  },
+  {
+    "id": 8,
+    "nameZh": "卡咪龟",
+    "nameEn": "Wartortle",
+    "genusZh": "龟宝可梦",
+    "flavorTextZh": "如果拍打它的头部，它会 把头缩进壳里，但尾巴 还是会露出来一点点。",
+    "types": [
+      "water"
+    ],
+    "captureRate": 45,
+    "baseStats": {
+      "hp": 59,
+      "atk": 63,
+      "def": 80,
+      "spd": 58
+    },
+    "height": 1,
+    "weight": 22.5,
+    "isLegendary": false,
+    "rarity": "epic",
+    "familyId": 7,
+    "evolvesTo": [
+      {
+        "id": 9,
+        "candyCost": 100
+      }
+    ],
+    "habitats": [
+      "beach"
+    ]
+  },
+  {
+    "id": 9,
+    "nameZh": "水箭龟",
+    "nameEn": "Blastoise",
+    "genusZh": "甲壳宝可梦",
+    "flavorTextZh": "一旦锁定了目标， 它会以超越了消防 水枪的力道来喷水。",
+    "types": [
+      "water"
+    ],
+    "captureRate": 45,
+    "baseStats": {
+      "hp": 79,
+      "atk": 83,
+      "def": 100,
+      "spd": 78
+    },
+    "height": 1.6,
+    "weight": 85.5,
+    "isLegendary": false,
+    "rarity": "epic",
+    "familyId": 7,
+    "evolvesTo": [],
+    "habitats": [
+      "beach"
+    ]
+  },
+  {
+    "id": 10,
+    "nameZh": "绿毛虫",
+    "nameEn": "Caterpie",
+    "genusZh": "虫宝宝宝可梦",
+    "flavorTextZh": "被鸟宝可梦袭击时 会从触角中释放出臭气抵抗， 但也经常会成为鸟食。",
+    "types": [
+      "bug"
+    ],
+    "captureRate": 255,
+    "baseStats": {
+      "hp": 45,
+      "atk": 30,
+      "def": 35,
+      "spd": 45
+    },
+    "height": 0.3,
+    "weight": 2.9,
+    "isLegendary": false,
+    "rarity": "common",
+    "familyId": 10,
+    "evolvesTo": [
+      {
+        "id": 11,
+        "candyCost": 25
+      }
+    ],
+    "habitats": [
+      "forest"
+    ]
+  },
+  {
+    "id": 11,
+    "nameZh": "铁甲蛹",
+    "nameEn": "Metapod",
+    "genusZh": "蛹宝可梦",
+    "flavorTextZh": "壳中藏着软乎乎的身体。 几乎不动是为了防止 身体一不留神就露出来。",
+    "types": [
+      "bug"
+    ],
+    "captureRate": 120,
+    "baseStats": {
+      "hp": 50,
+      "atk": 20,
+      "def": 55,
+      "spd": 30
+    },
+    "height": 0.7,
+    "weight": 9.9,
+    "isLegendary": false,
+    "rarity": "uncommon",
+    "familyId": 10,
+    "evolvesTo": [
+      {
+        "id": 12,
+        "candyCost": 100
+      }
+    ],
+    "habitats": [
+      "forest"
+    ]
+  },
+  {
+    "id": 12,
+    "nameZh": "巴大蝶",
+    "nameEn": "Butterfree",
+    "genusZh": "蝴蝶宝可梦",
+    "flavorTextZh": "仔细观察那对大眼睛的话， 会发现其实是许许多多小眼睛 聚集在一起形成的。",
+    "types": [
+      "bug",
+      "flying"
+    ],
+    "captureRate": 45,
+    "baseStats": {
+      "hp": 60,
+      "atk": 45,
+      "def": 50,
+      "spd": 70
+    },
+    "height": 1.1,
+    "weight": 32,
+    "isLegendary": false,
+    "rarity": "epic",
+    "familyId": 10,
+    "evolvesTo": [],
+    "habitats": [
+      "forest",
+      "starlight"
+    ]
+  },
+  {
+    "id": 13,
+    "nameZh": "独角虫",
+    "nameEn": "Weedle",
+    "genusZh": "毛毛虫宝可梦",
+    "flavorTextZh": "头上长有尖锐的针。 它喜欢藏在森林或 草丛里大量吞食树叶。",
+    "types": [
+      "bug",
+      "poison"
+    ],
+    "captureRate": 255,
+    "baseStats": {
+      "hp": 40,
+      "atk": 35,
+      "def": 30,
+      "spd": 50
+    },
+    "height": 0.3,
+    "weight": 3.2,
+    "isLegendary": false,
+    "rarity": "common",
+    "familyId": 13,
+    "evolvesTo": [
+      {
+        "id": 14,
+        "candyCost": 25
+      }
+    ],
+    "habitats": [
+      "forest"
+    ]
+  },
+  {
+    "id": 14,
+    "nameZh": "铁壳蛹",
+    "nameEn": "Kakuna",
+    "genusZh": "蛹宝可梦",
+    "flavorTextZh": "虽然几乎动也动不了， 但是如果遇到了危险， 有时似乎会竖起毒刺来反抗。",
+    "types": [
+      "bug",
+      "poison"
+    ],
+    "captureRate": 120,
+    "baseStats": {
+      "hp": 45,
+      "atk": 25,
+      "def": 50,
+      "spd": 35
+    },
+    "height": 0.6,
+    "weight": 10,
+    "isLegendary": false,
+    "rarity": "uncommon",
+    "familyId": 13,
+    "evolvesTo": [
+      {
+        "id": 15,
+        "candyCost": 100
+      }
+    ],
+    "habitats": [
+      "forest"
+    ]
+  },
+  {
+    "id": 15,
+    "nameZh": "大针蜂",
+    "nameEn": "Beedrill",
+    "genusZh": "毒蜂宝可梦",
+    "flavorTextZh": "它会用双手和 尾部的３根毒针 反复刺伤敌人。",
+    "types": [
+      "bug",
+      "poison"
+    ],
+    "captureRate": 45,
+    "baseStats": {
+      "hp": 65,
+      "atk": 90,
+      "def": 40,
+      "spd": 75
+    },
+    "height": 1,
+    "weight": 29.5,
+    "isLegendary": false,
+    "rarity": "epic",
+    "familyId": 13,
+    "evolvesTo": [],
+    "habitats": [
+      "forest"
+    ]
+  },
+  {
+    "id": 16,
+    "nameZh": "波波",
+    "nameEn": "Pidgey",
+    "genusZh": "小鸟宝可梦",
+    "flavorTextZh": "性格沉着冷静，即使受到 攻击也很少反击，只会朝 对手扬起沙子保护自己。",
+    "types": [
+      "normal",
+      "flying"
+    ],
+    "captureRate": 255,
+    "baseStats": {
+      "hp": 40,
+      "atk": 45,
+      "def": 40,
+      "spd": 56
+    },
+    "height": 0.3,
+    "weight": 1.8,
+    "isLegendary": false,
+    "rarity": "common",
+    "familyId": 16,
+    "evolvesTo": [
+      {
+        "id": 17,
+        "candyCost": 25
+      }
+    ],
+    "habitats": [
+      "meadow",
+      "starlight"
+    ]
+  },
+  {
+    "id": 17,
+    "nameZh": "比比鸟",
+    "nameEn": "Pidgeotto",
+    "genusZh": "鸟宝可梦",
+    "flavorTextZh": "拥有超群的体力，而且 飞翔范围广，经常飞到 很远的地方寻找食物。",
+    "types": [
+      "normal",
+      "flying"
+    ],
+    "captureRate": 120,
+    "baseStats": {
+      "hp": 63,
+      "atk": 60,
+      "def": 55,
+      "spd": 71
+    },
+    "height": 1.1,
+    "weight": 30,
+    "isLegendary": false,
+    "rarity": "uncommon",
+    "familyId": 16,
+    "evolvesTo": [
+      {
+        "id": 18,
+        "candyCost": 100
+      }
+    ],
+    "habitats": [
+      "meadow",
+      "starlight"
+    ]
+  },
+  {
+    "id": 18,
+    "nameZh": "大比鸟",
+    "nameEn": "Pidgeot",
+    "genusZh": "鸟宝可梦",
+    "flavorTextZh": "以２马赫的飞行速度来 觅食。它巨大的爪子是 非常令人惧怕的武器。",
+    "types": [
+      "normal",
+      "flying"
+    ],
+    "captureRate": 45,
+    "baseStats": {
+      "hp": 83,
+      "atk": 80,
+      "def": 75,
+      "spd": 101
+    },
+    "height": 1.5,
+    "weight": 39.5,
+    "isLegendary": false,
+    "rarity": "epic",
+    "familyId": 16,
+    "evolvesTo": [],
+    "habitats": [
+      "meadow",
+      "starlight"
+    ]
+  },
+  {
+    "id": 19,
+    "nameZh": "小拉达",
+    "nameEn": "Rattata",
+    "genusZh": "鼠宝可梦",
+    "flavorTextZh": "门牙会终生生长，所以必须要保养。 不准备好锉刀的话，会把柱子都啃掉。",
+    "types": [
+      "normal"
+    ],
+    "captureRate": 255,
+    "baseStats": {
+      "hp": 30,
+      "atk": 56,
+      "def": 35,
+      "spd": 72
+    },
+    "height": 0.3,
+    "weight": 3.5,
+    "isLegendary": false,
+    "rarity": "common",
+    "familyId": 19,
+    "evolvesTo": [
+      {
+        "id": 20,
+        "candyCost": 50
+      }
+    ],
+    "habitats": [
+      "meadow"
+    ]
+  },
+  {
+    "id": 20,
+    "nameZh": "拉达",
+    "nameEn": "Raticate",
+    "genusZh": "鼠宝可梦",
+    "flavorTextZh": "游泳很在行。后脚带有小小的蹼， 会渡过河流，有时还会渡过大海。",
+    "types": [
+      "normal"
+    ],
+    "captureRate": 127,
+    "baseStats": {
+      "hp": 55,
+      "atk": 81,
+      "def": 60,
+      "spd": 97
+    },
+    "height": 0.7,
+    "weight": 18.5,
+    "isLegendary": false,
+    "rarity": "rare",
+    "familyId": 19,
+    "evolvesTo": [],
+    "habitats": [
+      "meadow"
+    ]
+  },
+  {
+    "id": 21,
+    "nameZh": "烈雀",
+    "nameEn": "Spearow",
+    "genusZh": "小鸟宝可梦",
+    "flavorTextZh": "翅膀很短，飞行也不大在行。 忙忙碌碌地来回走动， 啄食草丛里的虫宝可梦。",
+    "types": [
+      "normal",
+      "flying"
+    ],
+    "captureRate": 255,
+    "baseStats": {
+      "hp": 40,
+      "atk": 60,
+      "def": 30,
+      "spd": 70
+    },
+    "height": 0.3,
+    "weight": 2,
+    "isLegendary": false,
+    "rarity": "common",
+    "familyId": 21,
+    "evolvesTo": [
+      {
+        "id": 22,
+        "candyCost": 50
+      }
+    ],
+    "habitats": [
+      "meadow",
+      "starlight"
+    ]
+  },
+  {
+    "id": 22,
+    "nameZh": "大嘴雀",
+    "nameEn": "Fearow",
+    "genusZh": "鸟嘴宝可梦",
+    "flavorTextZh": "因为很强壮而持久力优秀。 即使载着很重的货物持续 飞行一整天也平心静气。",
+    "types": [
+      "normal",
+      "flying"
+    ],
+    "captureRate": 90,
+    "baseStats": {
+      "hp": 65,
+      "atk": 90,
+      "def": 65,
+      "spd": 100
+    },
+    "height": 1.2,
+    "weight": 38,
+    "isLegendary": false,
+    "rarity": "rare",
+    "familyId": 21,
+    "evolvesTo": [],
+    "habitats": [
+      "meadow",
+      "starlight"
+    ]
+  },
+  {
+    "id": 23,
+    "nameZh": "阿柏蛇",
+    "nameEn": "Ekans",
+    "genusZh": "蛇宝可梦",
+    "flavorTextZh": "甚至可以通过让颚脱位来 吞食比自己更大的猎物。 进食后就会蜷缩起身体进行休息。",
+    "types": [
+      "poison"
+    ],
+    "captureRate": 255,
+    "baseStats": {
+      "hp": 35,
+      "atk": 60,
+      "def": 44,
+      "spd": 55
+    },
+    "height": 2,
+    "weight": 6.9,
+    "isLegendary": false,
+    "rarity": "common",
+    "familyId": 23,
+    "evolvesTo": [
+      {
+        "id": 24,
+        "candyCost": 50
+      }
+    ],
+    "habitats": [
+      "forest"
+    ]
+  },
+  {
+    "id": 24,
+    "nameZh": "阿柏怪",
+    "nameEn": "Arbok",
+    "genusZh": "眼镜蛇宝可梦",
+    "flavorTextZh": "根据最新的研究显示， 它们腹部的花纹有着 ２０种以上不同的图案。",
+    "types": [
+      "poison"
+    ],
+    "captureRate": 90,
+    "baseStats": {
+      "hp": 60,
+      "atk": 95,
+      "def": 69,
+      "spd": 80
+    },
+    "height": 3.5,
+    "weight": 65,
+    "isLegendary": false,
+    "rarity": "rare",
+    "familyId": 23,
+    "evolvesTo": [],
+    "habitats": [
+      "forest"
+    ]
+  },
+  {
+    "id": 25,
+    "nameZh": "皮卡丘",
+    "nameEn": "Pikachu",
+    "genusZh": "鼠宝可梦",
+    "flavorTextZh": "最近发表了聚集大量皮卡丘， 建造发电厂的计划。",
+    "types": [
+      "electric"
+    ],
+    "captureRate": 190,
+    "baseStats": {
+      "hp": 35,
+      "atk": 55,
+      "def": 40,
+      "spd": 90
+    },
+    "height": 0.4,
+    "weight": 6,
+    "isLegendary": false,
+    "rarity": "common",
+    "familyId": 25,
+    "evolvesTo": [
+      {
+        "id": 26,
+        "candyCost": 50
+      }
+    ],
+    "habitats": [
+      "meadow"
+    ]
+  },
+  {
+    "id": 26,
+    "nameZh": "雷丘",
+    "nameEn": "Raichu",
+    "genusZh": "鼠宝可梦",
+    "flavorTextZh": "电击有时候会达到十万伏特， 不小心碰到的话， 连印度象也会昏厥。",
+    "types": [
+      "electric"
+    ],
+    "captureRate": 75,
+    "baseStats": {
+      "hp": 60,
+      "atk": 90,
+      "def": 55,
+      "spd": 110
+    },
+    "height": 0.8,
+    "weight": 30,
+    "isLegendary": false,
+    "rarity": "rare",
+    "familyId": 25,
+    "evolvesTo": [],
+    "habitats": [
+      "meadow"
+    ]
+  },
+  {
+    "id": 27,
+    "nameZh": "穿山鼠",
+    "nameEn": "Sandshrew",
+    "genusZh": "鼠宝可梦",
+    "flavorTextZh": "可以蜷缩身体变成球的样子。 骨碌碌滚动着在沙漠里高速移动。",
+    "types": [
+      "ground"
+    ],
+    "captureRate": 255,
+    "baseStats": {
+      "hp": 50,
+      "atk": 75,
+      "def": 85,
+      "spd": 40
+    },
+    "height": 0.6,
+    "weight": 12,
+    "isLegendary": false,
+    "rarity": "common",
+    "familyId": 27,
+    "evolvesTo": [
+      {
+        "id": 28,
+        "candyCost": 50
+      }
+    ],
+    "habitats": [
+      "mountain"
+    ]
+  },
+  {
+    "id": 28,
+    "nameZh": "穿山王",
+    "nameEn": "Sandslash",
+    "genusZh": "鼠宝可梦",
+    "flavorTextZh": "虽然锐利却有点儿脆弱的爪子 和刺经常会折断。因为第二天 就会长好，所以不必在意。",
+    "types": [
+      "ground"
+    ],
+    "captureRate": 90,
+    "baseStats": {
+      "hp": 75,
+      "atk": 100,
+      "def": 110,
+      "spd": 65
+    },
+    "height": 1,
+    "weight": 29.5,
+    "isLegendary": false,
+    "rarity": "rare",
+    "familyId": 27,
+    "evolvesTo": [],
+    "habitats": [
+      "mountain"
+    ]
+  },
+  {
+    "id": 29,
+    "nameZh": "尼多兰",
+    "nameEn": "Nidoran-f",
+    "genusZh": "毒针宝可梦",
+    "flavorTextZh": "虽然它性格温顺不喜欢战斗， 但由于小犄角中含有毒液， 请一定要小心提防。",
+    "types": [
+      "poison"
+    ],
+    "captureRate": 235,
+    "baseStats": {
+      "hp": 55,
+      "atk": 47,
+      "def": 52,
+      "spd": 41
+    },
+    "height": 0.4,
+    "weight": 7,
+    "isLegendary": false,
+    "rarity": "common",
+    "familyId": 29,
+    "evolvesTo": [
+      {
+        "id": 30,
+        "candyCost": 25
+      }
+    ],
+    "habitats": [
+      "forest"
+    ]
+  },
+  {
+    "id": 30,
+    "nameZh": "尼多娜",
+    "nameEn": "Nidorina",
+    "genusZh": "毒针宝可梦",
+    "flavorTextZh": "待在巢穴深处的时候， 它一定会把身上的刺收起来。 这表明它正处于放松状态。",
+    "types": [
+      "poison"
+    ],
+    "captureRate": 120,
+    "baseStats": {
+      "hp": 70,
+      "atk": 62,
+      "def": 67,
+      "spd": 56
+    },
+    "height": 0.8,
+    "weight": 20,
+    "isLegendary": false,
+    "rarity": "uncommon",
+    "familyId": 29,
+    "evolvesTo": [
+      {
+        "id": 31,
+        "candyCost": 100
+      }
+    ],
+    "habitats": [
+      "forest"
+    ]
+  },
+  {
+    "id": 31,
+    "nameZh": "尼多后",
+    "nameEn": "Nidoqueen",
+    "genusZh": "钻锥宝可梦",
+    "flavorTextZh": "坚硬的鳞片覆盖着 强壮的身体。据说它的 鳞片会自己长出新的。",
+    "types": [
+      "poison",
+      "ground"
+    ],
+    "captureRate": 45,
+    "baseStats": {
+      "hp": 90,
+      "atk": 92,
+      "def": 87,
+      "spd": 76
+    },
+    "height": 1.3,
+    "weight": 60,
+    "isLegendary": false,
+    "rarity": "epic",
+    "familyId": 29,
+    "evolvesTo": [],
+    "habitats": [
+      "forest",
+      "mountain"
+    ]
+  },
+  {
+    "id": 32,
+    "nameZh": "尼多朗",
+    "nameEn": "Nidoran-m",
+    "genusZh": "毒针宝可梦",
+    "flavorTextZh": "一直竖起它的大耳朵 感知周围的情形。当它 察觉到危险便会使用毒针。",
+    "types": [
+      "poison"
+    ],
+    "captureRate": 235,
+    "baseStats": {
+      "hp": 46,
+      "atk": 57,
+      "def": 40,
+      "spd": 50
+    },
+    "height": 0.5,
+    "weight": 9,
+    "isLegendary": false,
+    "rarity": "common",
+    "familyId": 32,
+    "evolvesTo": [
+      {
+        "id": 33,
+        "candyCost": 25
+      }
+    ],
+    "habitats": [
+      "forest"
+    ]
+  },
+  {
+    "id": 33,
+    "nameZh": "尼多力诺",
+    "nameEn": "Nidorino",
+    "genusZh": "毒针宝可梦",
+    "flavorTextZh": "头上的犄角里含有毒素， 当犄角撞穿了什么东西时， 毒素就会随着冲击而流出。",
+    "types": [
+      "poison"
+    ],
+    "captureRate": 120,
+    "baseStats": {
+      "hp": 61,
+      "atk": 72,
+      "def": 57,
+      "spd": 65
+    },
+    "height": 0.9,
+    "weight": 19.5,
+    "isLegendary": false,
+    "rarity": "uncommon",
+    "familyId": 32,
+    "evolvesTo": [
+      {
+        "id": 34,
+        "candyCost": 100
+      }
+    ],
+    "habitats": [
+      "forest"
+    ]
+  },
+  {
+    "id": 34,
+    "nameZh": "尼多王",
+    "nameEn": "Nidoking",
+    "genusZh": "钻锥宝可梦",
+    "flavorTextZh": "通过活用自己钢一般坚硬的 皮肤来使出强力的撞击。它的 犄角坚硬得能够刺穿钻石。",
+    "types": [
+      "poison",
+      "ground"
+    ],
+    "captureRate": 45,
+    "baseStats": {
+      "hp": 81,
+      "atk": 102,
+      "def": 77,
+      "spd": 85
+    },
+    "height": 1.4,
+    "weight": 62,
+    "isLegendary": false,
+    "rarity": "epic",
+    "familyId": 32,
+    "evolvesTo": [],
+    "habitats": [
+      "forest",
+      "mountain"
+    ]
+  },
+  {
+    "id": 35,
+    "nameZh": "皮皮",
+    "nameEn": "Clefairy",
+    "genusZh": "妖精宝可梦",
+    "flavorTextZh": "因为可爱的举止和样子， 不论男女老幼都很喜欢它。 但数量稀少。",
+    "types": [
+      "fairy"
+    ],
+    "captureRate": 150,
+    "baseStats": {
+      "hp": 70,
+      "atk": 45,
+      "def": 48,
+      "spd": 35
+    },
+    "height": 0.6,
+    "weight": 7.5,
+    "isLegendary": false,
+    "rarity": "uncommon",
+    "familyId": 35,
+    "evolvesTo": [
+      {
+        "id": 36,
+        "candyCost": 50
+      }
+    ],
+    "habitats": [
+      "meadow",
+      "starlight"
+    ]
+  },
+  {
+    "id": 36,
+    "nameZh": "皮可西",
+    "nameEn": "Clefable",
+    "genusZh": "妖精宝可梦",
+    "flavorTextZh": "不喜欢在人面前现身。 喜欢群居在深山里静静地生活。",
+    "types": [
+      "fairy"
+    ],
+    "captureRate": 25,
+    "baseStats": {
+      "hp": 95,
+      "atk": 70,
+      "def": 73,
+      "spd": 60
+    },
+    "height": 1.3,
+    "weight": 40,
+    "isLegendary": false,
+    "rarity": "epic",
+    "familyId": 35,
+    "evolvesTo": [],
+    "habitats": [
+      "meadow",
+      "starlight"
+    ]
+  },
+  {
+    "id": 37,
+    "nameZh": "六尾",
+    "nameEn": "Vulpix",
+    "genusZh": "狐狸宝可梦",
+    "flavorTextZh": "因为毛色和尾巴非常漂亮， 所以很有人气。伴随着成长， 尾巴会分开，长得越来越多。",
+    "types": [
+      "fire"
+    ],
+    "captureRate": 190,
+    "baseStats": {
+      "hp": 38,
+      "atk": 41,
+      "def": 40,
+      "spd": 65
+    },
+    "height": 0.6,
+    "weight": 9.9,
+    "isLegendary": false,
+    "rarity": "common",
+    "familyId": 37,
+    "evolvesTo": [
+      {
+        "id": 38,
+        "candyCost": 50
+      }
+    ],
+    "habitats": [
+      "mountain"
+    ]
+  },
+  {
+    "id": 38,
+    "nameZh": "九尾",
+    "nameEn": "Ninetales",
+    "genusZh": "狐狸宝可梦",
+    "flavorTextZh": "至今还流传着９位圣者 合体变成九尾的传说， 是充满神秘色彩的宝可梦。",
+    "types": [
+      "fire"
+    ],
+    "captureRate": 75,
+    "baseStats": {
+      "hp": 73,
+      "atk": 76,
+      "def": 75,
+      "spd": 100
+    },
+    "height": 1.1,
+    "weight": 19.9,
+    "isLegendary": false,
+    "rarity": "rare",
+    "familyId": 37,
+    "evolvesTo": [],
+    "habitats": [
+      "mountain"
+    ]
+  },
+  {
+    "id": 39,
+    "nameZh": "胖丁",
+    "nameEn": "Jigglypuff",
+    "genusZh": "气球宝可梦",
+    "flavorTextZh": "把肚子鼓得大大的， 唱出神奇的旋律。 听到后就会马上昏昏欲睡。",
+    "types": [
+      "normal",
+      "fairy"
+    ],
+    "captureRate": 170,
+    "baseStats": {
+      "hp": 115,
+      "atk": 45,
+      "def": 20,
+      "spd": 20
+    },
+    "height": 0.5,
+    "weight": 5.5,
+    "isLegendary": false,
+    "rarity": "uncommon",
+    "familyId": 39,
+    "evolvesTo": [
+      {
+        "id": 40,
+        "candyCost": 50
+      }
+    ],
+    "habitats": [
+      "meadow"
+    ]
+  },
+  {
+    "id": 40,
+    "nameZh": "胖可丁",
+    "nameEn": "Wigglytuff",
+    "genusZh": "气球宝可梦",
+    "flavorTextZh": "蓬松的毛发会随着季节转换 而掉落。收集这些毛发后 纺织成的毛线是高级商品。",
+    "types": [
+      "normal",
+      "fairy"
+    ],
+    "captureRate": 50,
+    "baseStats": {
+      "hp": 140,
+      "atk": 70,
+      "def": 45,
+      "spd": 45
+    },
+    "height": 1,
+    "weight": 12,
+    "isLegendary": false,
+    "rarity": "rare",
+    "familyId": 39,
+    "evolvesTo": [],
+    "habitats": [
+      "meadow"
+    ]
+  },
+  {
+    "id": 41,
+    "nameZh": "超音蝠",
+    "nameEn": "Zubat",
+    "genusZh": "蝙蝠宝可梦",
+    "flavorTextZh": "白天在洞穴里睡觉。 因为没有眼睛，所以用超音波 一边探测周围，一边飞行。",
+    "types": [
+      "poison",
+      "flying"
+    ],
+    "captureRate": 255,
+    "baseStats": {
+      "hp": 40,
+      "atk": 45,
+      "def": 35,
+      "spd": 55
+    },
+    "height": 0.8,
+    "weight": 7.5,
+    "isLegendary": false,
+    "rarity": "common",
+    "familyId": 41,
+    "evolvesTo": [
+      {
+        "id": 42,
+        "candyCost": 50
+      }
+    ],
+    "habitats": [
+      "forest",
+      "starlight"
+    ]
+  },
+  {
+    "id": 42,
+    "nameZh": "大嘴蝠",
+    "nameEn": "Golbat",
+    "genusZh": "蝙蝠宝可梦",
+    "flavorTextZh": "粗粗的牙齿像吸管一样， 中间是空的，因而意想不到的脆弱。 是为了吸血而特别进化的。",
+    "types": [
+      "poison",
+      "flying"
+    ],
+    "captureRate": 90,
+    "baseStats": {
+      "hp": 75,
+      "atk": 80,
+      "def": 70,
+      "spd": 90
+    },
+    "height": 1.6,
+    "weight": 55,
+    "isLegendary": false,
+    "rarity": "rare",
+    "familyId": 41,
+    "evolvesTo": [],
+    "habitats": [
+      "forest",
+      "starlight"
+    ]
+  },
+  {
+    "id": 43,
+    "nameZh": "走路草",
+    "nameEn": "Oddish",
+    "genusZh": "杂草宝可梦",
+    "flavorTextZh": "要是以为它是普通的草而 将它拔起，就会听到它的叫声。 这让人感到莫名的恐怖。",
+    "types": [
+      "grass",
+      "poison"
+    ],
+    "captureRate": 255,
+    "baseStats": {
+      "hp": 45,
+      "atk": 50,
+      "def": 55,
+      "spd": 30
+    },
+    "height": 0.5,
+    "weight": 5.4,
+    "isLegendary": false,
+    "rarity": "common",
+    "familyId": 43,
+    "evolvesTo": [
+      {
+        "id": 44,
+        "candyCost": 25
+      }
+    ],
+    "habitats": [
+      "meadow",
+      "forest"
+    ]
+  },
+  {
+    "id": 44,
+    "nameZh": "臭臭花",
+    "nameEn": "Gloom",
+    "genusZh": "杂草宝可梦",
+    "flavorTextZh": "奇臭无比！即使如此， 一千个人里总会出现 一个人喜欢闻这种味道。",
+    "types": [
+      "grass",
+      "poison"
+    ],
+    "captureRate": 120,
+    "baseStats": {
+      "hp": 60,
+      "atk": 65,
+      "def": 70,
+      "spd": 40
+    },
+    "height": 0.8,
+    "weight": 8.6,
+    "isLegendary": false,
+    "rarity": "uncommon",
+    "familyId": 43,
+    "evolvesTo": [
+      {
+        "id": 45,
+        "candyCost": 100
+      }
+    ],
+    "habitats": [
+      "meadow",
+      "forest"
+    ]
+  },
+  {
+    "id": 45,
+    "nameZh": "霸王花",
+    "nameEn": "Vileplume",
+    "genusZh": "花宝可梦",
+    "flavorTextZh": "为了散布有毒的花粉 而摇动其巨大的花瓣， 同时发出震耳的响声。",
+    "types": [
+      "grass",
+      "poison"
+    ],
+    "captureRate": 45,
+    "baseStats": {
+      "hp": 75,
+      "atk": 80,
+      "def": 85,
+      "spd": 50
+    },
+    "height": 1.2,
+    "weight": 18.6,
+    "isLegendary": false,
+    "rarity": "epic",
+    "familyId": 43,
+    "evolvesTo": [],
+    "habitats": [
+      "meadow",
+      "forest"
+    ]
+  },
+  {
+    "id": 46,
+    "nameZh": "派拉斯",
+    "nameEn": "Paras",
+    "genusZh": "蘑菇宝可梦",
+    "flavorTextZh": "即使不停地吃， 获取的营养也几乎都会被 背上生长的蘑菇夺走。",
+    "types": [
+      "bug",
+      "grass"
+    ],
+    "captureRate": 190,
+    "baseStats": {
+      "hp": 35,
+      "atk": 70,
+      "def": 55,
+      "spd": 25
+    },
+    "height": 0.3,
+    "weight": 5.4,
+    "isLegendary": false,
+    "rarity": "common",
+    "familyId": 46,
+    "evolvesTo": [
+      {
+        "id": 47,
+        "candyCost": 50
+      }
+    ],
+    "habitats": [
+      "forest",
+      "meadow"
+    ]
+  },
+  {
+    "id": 47,
+    "nameZh": "派拉斯特",
+    "nameEn": "Parasect",
+    "genusZh": "蘑菇宝可梦",
+    "flavorTextZh": "大大的蘑菇操纵着派拉斯特。 经常和灯罩夜菇争夺领地。",
+    "types": [
+      "bug",
+      "grass"
+    ],
+    "captureRate": 75,
+    "baseStats": {
+      "hp": 60,
+      "atk": 95,
+      "def": 80,
+      "spd": 30
+    },
+    "height": 1,
+    "weight": 29.5,
+    "isLegendary": false,
+    "rarity": "rare",
+    "familyId": 46,
+    "evolvesTo": [],
+    "habitats": [
+      "forest",
+      "meadow"
+    ]
+  },
+  {
+    "id": 48,
+    "nameZh": "毛球",
+    "nameEn": "Venonat",
+    "genusZh": "昆虫宝可梦",
+    "flavorTextZh": "在明亮的地方你便能发现它 具有雷达功能的大眼其实是 由许多个小眼睛聚集而成的。",
+    "types": [
+      "bug",
+      "poison"
+    ],
+    "captureRate": 190,
+    "baseStats": {
+      "hp": 60,
+      "atk": 55,
+      "def": 50,
+      "spd": 45
+    },
+    "height": 1,
+    "weight": 30,
+    "isLegendary": false,
+    "rarity": "common",
+    "familyId": 48,
+    "evolvesTo": [
+      {
+        "id": 49,
+        "candyCost": 50
+      }
+    ],
+    "habitats": [
+      "forest"
+    ]
+  },
+  {
+    "id": 49,
+    "nameZh": "摩鲁蛾",
+    "nameEn": "Venomoth",
+    "genusZh": "毒蛾宝可梦",
+    "flavorTextZh": "如果不小心把它翅膀上的鳞粉 沾到了身上，那不但会很难去除， 更糟的是毒素也会从那里渗入。",
+    "types": [
+      "bug",
+      "poison"
+    ],
+    "captureRate": 75,
+    "baseStats": {
+      "hp": 70,
+      "atk": 65,
+      "def": 60,
+      "spd": 90
+    },
+    "height": 1.5,
+    "weight": 12.5,
+    "isLegendary": false,
+    "rarity": "rare",
+    "familyId": 48,
+    "evolvesTo": [],
+    "habitats": [
+      "forest"
+    ]
+  },
+  {
+    "id": 50,
+    "nameZh": "地鼠",
+    "nameEn": "Diglett",
+    "genusZh": "鼹鼠宝可梦",
+    "flavorTextZh": "在地下啃食树根。 因有些品种的蔬菜会遭其啃食， 是可能对农户造成灾害的宝可梦。",
+    "types": [
+      "ground"
+    ],
+    "captureRate": 255,
+    "baseStats": {
+      "hp": 10,
+      "atk": 55,
+      "def": 25,
+      "spd": 95
+    },
+    "height": 0.2,
+    "weight": 0.8,
+    "isLegendary": false,
+    "rarity": "common",
+    "familyId": 50,
+    "evolvesTo": [
+      {
+        "id": 51,
+        "candyCost": 50
+      }
+    ],
+    "habitats": [
+      "mountain"
+    ]
+  },
+  {
+    "id": 51,
+    "nameZh": "三地鼠",
+    "nameEn": "Dugtrio",
+    "genusZh": "鼹鼠宝可梦",
+    "flavorTextZh": "三胞胎合作行动。 甚至连地下１００公里都能挖到， 这种力量是团队合作的成果。",
+    "types": [
+      "ground"
+    ],
+    "captureRate": 50,
+    "baseStats": {
+      "hp": 35,
+      "atk": 100,
+      "def": 50,
+      "spd": 120
+    },
+    "height": 0.7,
+    "weight": 33.3,
+    "isLegendary": false,
+    "rarity": "rare",
+    "familyId": 50,
+    "evolvesTo": [],
+    "habitats": [
+      "mountain"
+    ]
+  },
+  {
+    "id": 52,
+    "nameZh": "喵喵",
+    "nameEn": "Meowth",
+    "genusZh": "妖怪猫宝可梦",
+    "flavorTextZh": "白天就一直睡啊睡地度过， 太阳落山时才开始活动。 在夜晚的街道上搜寻硬币。",
+    "types": [
+      "normal"
+    ],
+    "captureRate": 255,
+    "baseStats": {
+      "hp": 40,
+      "atk": 45,
+      "def": 35,
+      "spd": 90
+    },
+    "height": 0.4,
+    "weight": 4.2,
+    "isLegendary": false,
+    "rarity": "common",
+    "familyId": 52,
+    "evolvesTo": [
+      {
+        "id": 53,
+        "candyCost": 50
+      }
+    ],
+    "habitats": [
+      "meadow"
+    ]
+  },
+  {
+    "id": 53,
+    "nameZh": "猫老大",
+    "nameEn": "Persian",
+    "genusZh": "暹罗猫宝可梦",
+    "flavorTextZh": "性情粗暴，只要视线对上就会 猛扑过来。被锐利的爪子抓到的话， 就会留下很深的伤口。",
+    "types": [
+      "normal"
+    ],
+    "captureRate": 90,
+    "baseStats": {
+      "hp": 65,
+      "atk": 70,
+      "def": 60,
+      "spd": 115
+    },
+    "height": 1,
+    "weight": 32,
+    "isLegendary": false,
+    "rarity": "rare",
+    "familyId": 52,
+    "evolvesTo": [],
+    "habitats": [
+      "meadow"
+    ]
+  },
+  {
+    "id": 54,
+    "nameZh": "可达鸭",
+    "nameEn": "Psyduck",
+    "genusZh": "鸭宝可梦",
+    "flavorTextZh": "不受自己控制， 时不时地会产生念力， 导致头痛流泪。",
+    "types": [
+      "water"
+    ],
+    "captureRate": 190,
+    "baseStats": {
+      "hp": 50,
+      "atk": 52,
+      "def": 48,
+      "spd": 55
+    },
+    "height": 0.8,
+    "weight": 19.6,
+    "isLegendary": false,
+    "rarity": "common",
+    "familyId": 54,
+    "evolvesTo": [
+      {
+        "id": 55,
+        "candyCost": 50
+      }
+    ],
+    "habitats": [
+      "beach"
+    ]
+  },
+  {
+    "id": 55,
+    "nameZh": "哥达鸭",
+    "nameEn": "Golduck",
+    "genusZh": "鸭宝可梦",
+    "flavorTextZh": "据说戴着额头红色的部分 就会被赋予神通力， 过去也曾因此被人类过度捕捉。",
+    "types": [
+      "water"
+    ],
+    "captureRate": 75,
+    "baseStats": {
+      "hp": 80,
+      "atk": 82,
+      "def": 78,
+      "spd": 85
+    },
+    "height": 1.7,
+    "weight": 76.6,
+    "isLegendary": false,
+    "rarity": "rare",
+    "familyId": 54,
+    "evolvesTo": [],
+    "habitats": [
+      "beach"
+    ]
+  },
+  {
+    "id": 56,
+    "nameZh": "猴怪",
+    "nameEn": "Mankey",
+    "genusZh": "猪猴宝可梦",
+    "flavorTextZh": "会没有任何征兆突然发怒。 如果大肆胡闹后谁都不在了的话， 又会因无法忍受孤独而再次发怒。",
+    "types": [
+      "fighting"
+    ],
+    "captureRate": 190,
+    "baseStats": {
+      "hp": 40,
+      "atk": 80,
+      "def": 35,
+      "spd": 70
+    },
+    "height": 0.5,
+    "weight": 28,
+    "isLegendary": false,
+    "rarity": "common",
+    "familyId": 56,
+    "evolvesTo": [
+      {
+        "id": 57,
+        "candyCost": 50
+      }
+    ],
+    "habitats": [
+      "mountain"
+    ]
+  },
+  {
+    "id": 57,
+    "nameZh": "火暴猴",
+    "nameEn": "Primeape",
+    "genusZh": "猪猴宝可梦",
+    "flavorTextZh": "因为太过生气以致于就这么死去， 这种事也是有的。 但死的时候表情很安详。",
+    "types": [
+      "fighting"
+    ],
+    "captureRate": 75,
+    "baseStats": {
+      "hp": 65,
+      "atk": 105,
+      "def": 60,
+      "spd": 95
+    },
+    "height": 1,
+    "weight": 32,
+    "isLegendary": false,
+    "rarity": "rare",
+    "familyId": 56,
+    "evolvesTo": [],
+    "habitats": [
+      "mountain"
+    ]
+  },
+  {
+    "id": 58,
+    "nameZh": "卡蒂狗",
+    "nameEn": "Growlithe",
+    "genusZh": "小狗宝可梦",
+    "flavorTextZh": "机灵而忠诚。但是对于 不认识的或是侵犯领地的， 会狂吠不停并作出威吓。",
+    "types": [
+      "fire"
+    ],
+    "captureRate": 190,
+    "baseStats": {
+      "hp": 55,
+      "atk": 70,
+      "def": 45,
+      "spd": 60
+    },
+    "height": 0.7,
+    "weight": 19,
+    "isLegendary": false,
+    "rarity": "common",
+    "familyId": 58,
+    "evolvesTo": [
+      {
+        "id": 59,
+        "candyCost": 50
+      }
+    ],
+    "habitats": [
+      "mountain"
+    ]
+  },
+  {
+    "id": 59,
+    "nameZh": "风速狗",
+    "nameEn": "Arcanine",
+    "genusZh": "传说宝可梦",
+    "flavorTextZh": "在东方的古代传说中也会出现。 充满威严，强壮而又美丽的宝可梦。",
+    "types": [
+      "fire"
+    ],
+    "captureRate": 75,
+    "baseStats": {
+      "hp": 90,
+      "atk": 110,
+      "def": 80,
+      "spd": 95
+    },
+    "height": 1.9,
+    "weight": 155,
+    "isLegendary": false,
+    "rarity": "rare",
+    "familyId": 58,
+    "evolvesTo": [],
+    "habitats": [
+      "mountain"
+    ]
+  },
+  {
+    "id": 60,
+    "nameZh": "蚊香蝌蚪",
+    "nameEn": "Poliwag",
+    "genusZh": "蝌蚪宝可梦",
+    "flavorTextZh": "漩涡是透明可见的内脏。 当颜色带有白色时， 说明是生什么病了。",
+    "types": [
+      "water"
+    ],
+    "captureRate": 255,
+    "baseStats": {
+      "hp": 40,
+      "atk": 50,
+      "def": 40,
+      "spd": 90
+    },
+    "height": 0.6,
+    "weight": 12.4,
+    "isLegendary": false,
+    "rarity": "common",
+    "familyId": 60,
+    "evolvesTo": [
+      {
+        "id": 61,
+        "candyCost": 25
+      }
+    ],
+    "habitats": [
+      "beach"
+    ]
+  },
+  {
+    "id": 61,
+    "nameZh": "蚊香君",
+    "nameEn": "Poliwhirl",
+    "genusZh": "蝌蚪宝可梦",
+    "flavorTextZh": "即使在陆地上也能正常生活， 但因为天敌的宝可梦较少， 所以更喜欢在水中生活。",
+    "types": [
+      "water"
+    ],
+    "captureRate": 120,
+    "baseStats": {
+      "hp": 65,
+      "atk": 65,
+      "def": 65,
+      "spd": 90
+    },
+    "height": 1,
+    "weight": 20,
+    "isLegendary": false,
+    "rarity": "uncommon",
+    "familyId": 60,
+    "evolvesTo": [
+      {
+        "id": 62,
+        "candyCost": 100
+      }
+    ],
+    "habitats": [
+      "beach"
+    ]
+  },
+  {
+    "id": 62,
+    "nameZh": "蚊香泳士",
+    "nameEn": "Poliwrath",
+    "genusZh": "蝌蚪宝可梦",
+    "flavorTextZh": "阿罗拉的蚊香泳士擅长蛙泳。 模仿蚊香泳士学习游泳的孩子也很多。",
+    "types": [
+      "water",
+      "fighting"
+    ],
+    "captureRate": 45,
+    "baseStats": {
+      "hp": 90,
+      "atk": 95,
+      "def": 95,
+      "spd": 70
+    },
+    "height": 1.3,
+    "weight": 54,
+    "isLegendary": false,
+    "rarity": "epic",
+    "familyId": 60,
+    "evolvesTo": [],
+    "habitats": [
+      "beach",
+      "mountain"
+    ]
+  },
+  {
+    "id": 63,
+    "nameZh": "凯西",
+    "nameEn": "Abra",
+    "genusZh": "念力宝可梦",
+    "flavorTextZh": "１天中有１８个小时在睡觉。 即使睡着，也能用瞬间移动 在树上移动，采树果吃。",
+    "types": [
+      "psychic"
+    ],
+    "captureRate": 200,
+    "baseStats": {
+      "hp": 25,
+      "atk": 20,
+      "def": 15,
+      "spd": 90
+    },
+    "height": 0.9,
+    "weight": 19.5,
+    "isLegendary": false,
+    "rarity": "common",
+    "familyId": 63,
+    "evolvesTo": [
+      {
+        "id": 64,
+        "candyCost": 25
+      }
+    ],
+    "habitats": [
+      "starlight"
+    ]
+  },
+  {
+    "id": 64,
+    "nameZh": "勇基拉",
+    "nameEn": "Kadabra",
+    "genusZh": "念力宝可梦",
+    "flavorTextZh": "也有说是超能力少年 无法抑制自己体内的 精神力量，变身而成。",
+    "types": [
+      "psychic"
+    ],
+    "captureRate": 100,
+    "baseStats": {
+      "hp": 40,
+      "atk": 35,
+      "def": 30,
+      "spd": 105
+    },
+    "height": 1.3,
+    "weight": 56.5,
+    "isLegendary": false,
+    "rarity": "uncommon",
+    "familyId": 63,
+    "evolvesTo": [
+      {
+        "id": 65,
+        "candyCost": 100
+      }
+    ],
+    "habitats": [
+      "starlight"
+    ]
+  },
+  {
+    "id": 65,
+    "nameZh": "胡地",
+    "nameEn": "Alakazam",
+    "genusZh": "念力宝可梦",
+    "flavorTextZh": "智商大约有５０００。 强大的念力满溢出来， 光是呆在旁边就会头痛不已。",
+    "types": [
+      "psychic"
+    ],
+    "captureRate": 50,
+    "baseStats": {
+      "hp": 55,
+      "atk": 50,
+      "def": 45,
+      "spd": 120
+    },
+    "height": 1.5,
+    "weight": 48,
+    "isLegendary": false,
+    "rarity": "rare",
+    "familyId": 63,
+    "evolvesTo": [],
+    "habitats": [
+      "starlight"
+    ]
+  },
+  {
+    "id": 66,
+    "nameZh": "腕力",
+    "nameEn": "Machop",
+    "genusZh": "怪力宝可梦",
+    "flavorTextZh": "非常喜欢锻炼。 盯着自己每天不断增大的肌肉， 愈加勤奋地锻炼。",
+    "types": [
+      "fighting"
+    ],
+    "captureRate": 180,
+    "baseStats": {
+      "hp": 70,
+      "atk": 80,
+      "def": 50,
+      "spd": 35
+    },
+    "height": 0.8,
+    "weight": 19.5,
+    "isLegendary": false,
+    "rarity": "common",
+    "familyId": 66,
+    "evolvesTo": [
+      {
+        "id": 67,
+        "candyCost": 25
+      }
+    ],
+    "habitats": [
+      "mountain"
+    ]
+  },
+  {
+    "id": 67,
+    "nameZh": "豪力",
+    "nameEn": "Machoke",
+    "genusZh": "怪力宝可梦",
+    "flavorTextZh": "不断锻炼的结果就是 拥有了非常惊人的力量。 灵活运用这力量帮助人类工作。",
+    "types": [
+      "fighting"
+    ],
+    "captureRate": 90,
+    "baseStats": {
+      "hp": 80,
+      "atk": 100,
+      "def": 70,
+      "spd": 45
+    },
+    "height": 1.5,
+    "weight": 70.5,
+    "isLegendary": false,
+    "rarity": "rare",
+    "familyId": 66,
+    "evolvesTo": [
+      {
+        "id": 68,
+        "candyCost": 100
+      }
+    ],
+    "habitats": [
+      "mountain"
+    ]
+  },
+  {
+    "id": 68,
+    "nameZh": "怪力",
+    "nameEn": "Machamp",
+    "genusZh": "怪力宝可梦",
+    "flavorTextZh": "使出百万吨级的拳击， 将阻挡的敌人击飞到 地平线的另一端。",
+    "types": [
+      "fighting"
+    ],
+    "captureRate": 45,
+    "baseStats": {
+      "hp": 90,
+      "atk": 130,
+      "def": 80,
+      "spd": 55
+    },
+    "height": 1.6,
+    "weight": 130,
+    "isLegendary": false,
+    "rarity": "epic",
+    "familyId": 66,
+    "evolvesTo": [],
+    "habitats": [
+      "mountain"
+    ]
+  },
+  {
+    "id": 69,
+    "nameZh": "喇叭芽",
+    "nameEn": "Bellsprout",
+    "genusZh": "花宝可梦",
+    "flavorTextZh": "喜欢温度高，有一定 湿度的地方。它会用 身上的藤蔓抓小虫来吃。",
+    "types": [
+      "grass",
+      "poison"
+    ],
+    "captureRate": 255,
+    "baseStats": {
+      "hp": 50,
+      "atk": 75,
+      "def": 35,
+      "spd": 40
+    },
+    "height": 0.7,
+    "weight": 4,
+    "isLegendary": false,
+    "rarity": "common",
+    "familyId": 69,
+    "evolvesTo": [
+      {
+        "id": 70,
+        "candyCost": 25
+      }
+    ],
+    "habitats": [
+      "meadow",
+      "forest"
+    ]
+  },
+  {
+    "id": 70,
+    "nameZh": "口呆花",
+    "nameEn": "Weepinbell",
+    "genusZh": "捕蝇宝可梦",
+    "flavorTextZh": "它在肚子饿的时候会 吞掉周围会动的东西， 分泌溶解液让其致命。",
+    "types": [
+      "grass",
+      "poison"
+    ],
+    "captureRate": 120,
+    "baseStats": {
+      "hp": 65,
+      "atk": 90,
+      "def": 50,
+      "spd": 55
+    },
+    "height": 1,
+    "weight": 6.4,
+    "isLegendary": false,
+    "rarity": "uncommon",
+    "familyId": 69,
+    "evolvesTo": [
+      {
+        "id": 71,
+        "candyCost": 100
+      }
+    ],
+    "habitats": [
+      "meadow",
+      "forest"
+    ]
+  },
+  {
+    "id": 71,
+    "nameZh": "大食花",
+    "nameEn": "Victreebel",
+    "genusZh": "捕蝇宝可梦",
+    "flavorTextZh": "用花蜜的香味引诱猎物。 据说被它吞入嘴里的东西， 只要1天就会溶解到连骨头都不剩。",
+    "types": [
+      "grass",
+      "poison"
+    ],
+    "captureRate": 45,
+    "baseStats": {
+      "hp": 80,
+      "atk": 105,
+      "def": 65,
+      "spd": 70
+    },
+    "height": 1.7,
+    "weight": 15.5,
+    "isLegendary": false,
+    "rarity": "epic",
+    "familyId": 69,
+    "evolvesTo": [],
+    "habitats": [
+      "meadow",
+      "forest"
+    ]
+  },
+  {
+    "id": 72,
+    "nameZh": "玛瑙水母",
+    "nameEn": "Tentacool",
+    "genusZh": "水母宝可梦",
+    "flavorTextZh": "在沙滩等地方晒干后， 依然能存活的情况也有很多。 泡在水里的话就会湿润复活。",
+    "types": [
+      "water",
+      "poison"
+    ],
+    "captureRate": 190,
+    "baseStats": {
+      "hp": 40,
+      "atk": 40,
+      "def": 35,
+      "spd": 70
+    },
+    "height": 0.9,
+    "weight": 45.5,
+    "isLegendary": false,
+    "rarity": "common",
+    "familyId": 72,
+    "evolvesTo": [
+      {
+        "id": 73,
+        "candyCost": 50
+      }
+    ],
+    "habitats": [
+      "beach",
+      "forest"
+    ]
+  },
+  {
+    "id": 73,
+    "nameZh": "毒刺水母",
+    "nameEn": "Tentacruel",
+    "genusZh": "水母宝可梦",
+    "flavorTextZh": "有毒的触手通常是８０根。 活得越久，触手的数量就越会减少。",
+    "types": [
+      "water",
+      "poison"
+    ],
+    "captureRate": 60,
+    "baseStats": {
+      "hp": 80,
+      "atk": 70,
+      "def": 65,
+      "spd": 100
+    },
+    "height": 1.6,
+    "weight": 55,
+    "isLegendary": false,
+    "rarity": "rare",
+    "familyId": 72,
+    "evolvesTo": [],
+    "habitats": [
+      "beach",
+      "forest"
+    ]
+  },
+  {
+    "id": 74,
+    "nameZh": "小拳石",
+    "nameEn": "Geodude",
+    "genusZh": "岩石宝可梦",
+    "flavorTextZh": "圆圆的很容易拿， 但要互相扔的话，又硬又重。 像打雪仗那样扔着玩会很危险。",
+    "types": [
+      "rock",
+      "ground"
+    ],
+    "captureRate": 255,
+    "baseStats": {
+      "hp": 40,
+      "atk": 80,
+      "def": 100,
+      "spd": 20
+    },
+    "height": 0.4,
+    "weight": 20,
+    "isLegendary": false,
+    "rarity": "common",
+    "familyId": 74,
+    "evolvesTo": [
+      {
+        "id": 75,
+        "candyCost": 25
+      }
+    ],
+    "habitats": [
+      "mountain"
+    ]
+  },
+  {
+    "id": 75,
+    "nameZh": "隆隆石",
+    "nameEn": "Graveler",
+    "genusZh": "岩石宝可梦",
+    "flavorTextZh": "非常喜欢吃长有苔藓的岩石。 发着嘎吱嘎吱的声音， １天吃１吨以上。",
+    "types": [
+      "rock",
+      "ground"
+    ],
+    "captureRate": 120,
+    "baseStats": {
+      "hp": 55,
+      "atk": 95,
+      "def": 115,
+      "spd": 35
+    },
+    "height": 1,
+    "weight": 105,
+    "isLegendary": false,
+    "rarity": "uncommon",
+    "familyId": 74,
+    "evolvesTo": [
+      {
+        "id": 76,
+        "candyCost": 100
+      }
+    ],
+    "habitats": [
+      "mountain"
+    ]
+  },
+  {
+    "id": 76,
+    "nameZh": "隆隆岩",
+    "nameEn": "Golem",
+    "genusZh": "重量级宝可梦",
+    "flavorTextZh": "即使用炸药爆破身体也毫发无伤， 但非常讨厌湿气和雨。",
+    "types": [
+      "rock",
+      "ground"
+    ],
+    "captureRate": 45,
+    "baseStats": {
+      "hp": 80,
+      "atk": 120,
+      "def": 130,
+      "spd": 45
+    },
+    "height": 1.4,
+    "weight": 300,
+    "isLegendary": false,
+    "rarity": "epic",
+    "familyId": 74,
+    "evolvesTo": [],
+    "habitats": [
+      "mountain"
+    ]
+  },
+  {
+    "id": 77,
+    "nameZh": "小火马",
+    "nameEn": "Ponyta",
+    "genusZh": "火马宝可梦",
+    "flavorTextZh": "在用力跳跃之后，会 用蹄子和脚上的肌肉 来缓解着地时的撞击。",
+    "types": [
+      "fire"
+    ],
+    "captureRate": 190,
+    "baseStats": {
+      "hp": 50,
+      "atk": 85,
+      "def": 55,
+      "spd": 90
+    },
+    "height": 1,
+    "weight": 30,
+    "isLegendary": false,
+    "rarity": "common",
+    "familyId": 77,
+    "evolvesTo": [
+      {
+        "id": 78,
+        "candyCost": 50
+      }
+    ],
+    "habitats": [
+      "mountain"
+    ]
+  },
+  {
+    "id": 78,
+    "nameZh": "烈焰马",
+    "nameEn": "Rapidash",
+    "genusZh": "火马宝可梦",
+    "flavorTextZh": "总之就是喜欢跑步。如果 发现有谁跑得比自己更快， 就会用尽全力去追赶。",
+    "types": [
+      "fire"
+    ],
+    "captureRate": 60,
+    "baseStats": {
+      "hp": 65,
+      "atk": 100,
+      "def": 70,
+      "spd": 105
+    },
+    "height": 1.7,
+    "weight": 95,
+    "isLegendary": false,
+    "rarity": "rare",
+    "familyId": 77,
+    "evolvesTo": [],
+    "habitats": [
+      "mountain"
+    ]
+  },
+  {
+    "id": 79,
+    "nameZh": "呆呆兽",
+    "nameEn": "Slowpoke",
+    "genusZh": "憨憨宝可梦",
+    "flavorTextZh": "长长的尾巴经常被揪断。 因为也不会觉得特别痛， 马上会长出来，所以并不在意。",
+    "types": [
+      "water",
+      "psychic"
+    ],
+    "captureRate": 190,
+    "baseStats": {
+      "hp": 90,
+      "atk": 65,
+      "def": 65,
+      "spd": 15
+    },
+    "height": 1.2,
+    "weight": 36,
+    "isLegendary": false,
+    "rarity": "common",
+    "familyId": 79,
+    "evolvesTo": [
+      {
+        "id": 80,
+        "candyCost": 50
+      }
+    ],
+    "habitats": [
+      "beach",
+      "starlight"
+    ]
+  },
+  {
+    "id": 80,
+    "nameZh": "呆壳兽",
+    "nameEn": "Slowbro",
+    "genusZh": "寄居蟹宝可梦",
+    "flavorTextZh": "呆呆地望着大海。 因大舌贝的毒在身体中循环 而变得越来越傻乎乎。",
+    "types": [
+      "water",
+      "psychic"
+    ],
+    "captureRate": 75,
+    "baseStats": {
+      "hp": 95,
+      "atk": 75,
+      "def": 110,
+      "spd": 30
+    },
+    "height": 1.6,
+    "weight": 78.5,
+    "isLegendary": false,
+    "rarity": "rare",
+    "familyId": 79,
+    "evolvesTo": [],
+    "habitats": [
+      "beach",
+      "starlight"
+    ]
+  },
+  {
+    "id": 81,
+    "nameZh": "小磁怪",
+    "nameEn": "Magnemite",
+    "genusZh": "磁铁宝可梦",
+    "flavorTextZh": "聚集在有电的地方。 也会密密麻麻地贴在 输送电力的铁塔等地方。",
+    "types": [
+      "electric",
+      "steel"
+    ],
+    "captureRate": 190,
+    "baseStats": {
+      "hp": 25,
+      "atk": 35,
+      "def": 70,
+      "spd": 45
+    },
+    "height": 0.3,
+    "weight": 6,
+    "isLegendary": false,
+    "rarity": "common",
+    "familyId": 81,
+    "evolvesTo": [
+      {
+        "id": 82,
+        "candyCost": 50
+      }
+    ],
+    "habitats": [
+      "meadow",
+      "mountain"
+    ]
+  },
+  {
+    "id": 82,
+    "nameZh": "三合一磁怪",
+    "nameEn": "Magneton",
+    "genusZh": "磁铁宝可梦",
+    "flavorTextZh": "连接的时候，３只小磁怪的 脑袋也会连成一体。 但并不会变得３倍聪明。",
+    "types": [
+      "electric",
+      "steel"
+    ],
+    "captureRate": 60,
+    "baseStats": {
+      "hp": 50,
+      "atk": 60,
+      "def": 95,
+      "spd": 70
+    },
+    "height": 1,
+    "weight": 60,
+    "isLegendary": false,
+    "rarity": "rare",
+    "familyId": 81,
+    "evolvesTo": [],
+    "habitats": [
+      "meadow",
+      "mountain"
+    ]
+  },
+  {
+    "id": 83,
+    "nameZh": "大葱鸭",
+    "nameEn": "Farfetchd",
+    "genusZh": "黄嘴鸭宝可梦",
+    "flavorTextZh": "居住在茎状植物生长的地方。 由于这种植物极为稀少而罕见， 大葱鸭的数量似乎也在减少。",
+    "types": [
+      "normal",
+      "flying"
+    ],
+    "captureRate": 45,
+    "baseStats": {
+      "hp": 52,
+      "atk": 90,
+      "def": 55,
+      "spd": 60
+    },
+    "height": 0.8,
+    "weight": 15,
+    "isLegendary": false,
+    "rarity": "epic",
+    "familyId": 83,
+    "evolvesTo": [],
+    "habitats": [
+      "meadow",
+      "starlight"
+    ]
+  },
+  {
+    "id": 84,
+    "nameZh": "嘟嘟",
+    "nameEn": "Doduo",
+    "genusZh": "两头鸟宝可梦",
+    "flavorTextZh": "羽毛较短所以不擅长飞行， 但是拥有发达的双脚， 能够以很快的速度奔跑。",
+    "types": [
+      "normal",
+      "flying"
+    ],
+    "captureRate": 190,
+    "baseStats": {
+      "hp": 35,
+      "atk": 85,
+      "def": 45,
+      "spd": 75
+    },
+    "height": 1.4,
+    "weight": 39.2,
+    "isLegendary": false,
+    "rarity": "common",
+    "familyId": 84,
+    "evolvesTo": [
+      {
+        "id": 85,
+        "candyCost": 50
+      }
+    ],
+    "habitats": [
+      "meadow",
+      "starlight"
+    ]
+  },
+  {
+    "id": 85,
+    "nameZh": "嘟嘟利",
+    "nameEn": "Dodrio",
+    "genusZh": "三头鸟宝可梦",
+    "flavorTextZh": "由嘟嘟的某个头分裂 出的变种。以60千米的 时速在草原上奔跑。",
+    "types": [
+      "normal",
+      "flying"
+    ],
+    "captureRate": 45,
+    "baseStats": {
+      "hp": 60,
+      "atk": 110,
+      "def": 70,
+      "spd": 110
+    },
+    "height": 1.8,
+    "weight": 85.2,
+    "isLegendary": false,
+    "rarity": "epic",
+    "familyId": 84,
+    "evolvesTo": [],
+    "habitats": [
+      "meadow",
+      "starlight"
+    ]
+  },
+  {
+    "id": 86,
+    "nameZh": "小海狮",
+    "nameEn": "Seel",
+    "genusZh": "海狮宝可梦",
+    "flavorTextZh": "人们一直以为它只生活在寒冷的海域。 它出现在阿罗拉的原因是个谜。",
+    "types": [
+      "water"
+    ],
+    "captureRate": 190,
+    "baseStats": {
+      "hp": 65,
+      "atk": 45,
+      "def": 55,
+      "spd": 45
+    },
+    "height": 1.1,
+    "weight": 90,
+    "isLegendary": false,
+    "rarity": "common",
+    "familyId": 86,
+    "evolvesTo": [
+      {
+        "id": 87,
+        "candyCost": 50
+      }
+    ],
+    "habitats": [
+      "beach"
+    ]
+  },
+  {
+    "id": 87,
+    "nameZh": "白海狮",
+    "nameEn": "Dewgong",
+    "genusZh": "海狮宝可梦",
+    "flavorTextZh": "能以８节的速度在海里游动， 并搜寻能当做猎物的宝可梦。 特别喜欢吃弱丁鱼。",
+    "types": [
+      "water",
+      "ice"
+    ],
+    "captureRate": 75,
+    "baseStats": {
+      "hp": 90,
+      "atk": 70,
+      "def": 80,
+      "spd": 70
+    },
+    "height": 1.7,
+    "weight": 120,
+    "isLegendary": false,
+    "rarity": "rare",
+    "familyId": 86,
+    "evolvesTo": [],
+    "habitats": [
+      "beach"
+    ]
+  },
+  {
+    "id": 88,
+    "nameZh": "臭泥",
+    "nameEn": "Grimer",
+    "genusZh": "污泥宝可梦",
+    "flavorTextZh": "工厂排放的污泥废液 是其主要的饵料。 最近数量减少了。",
+    "types": [
+      "poison"
+    ],
+    "captureRate": 190,
+    "baseStats": {
+      "hp": 80,
+      "atk": 80,
+      "def": 50,
+      "spd": 25
+    },
+    "height": 0.9,
+    "weight": 30,
+    "isLegendary": false,
+    "rarity": "common",
+    "familyId": 88,
+    "evolvesTo": [
+      {
+        "id": 89,
+        "candyCost": 50
+      }
+    ],
+    "habitats": [
+      "forest"
+    ]
+  },
+  {
+    "id": 89,
+    "nameZh": "臭臭泥",
+    "nameEn": "Muk",
+    "genusZh": "污泥宝可梦",
+    "flavorTextZh": "总之就是臭得鼻子都不敢呼吸。 但是也存在着部分觉得这味道 很不错的臭臭泥爱好者。",
+    "types": [
+      "poison"
+    ],
+    "captureRate": 75,
+    "baseStats": {
+      "hp": 105,
+      "atk": 105,
+      "def": 75,
+      "spd": 50
+    },
+    "height": 1.2,
+    "weight": 30,
+    "isLegendary": false,
+    "rarity": "rare",
+    "familyId": 88,
+    "evolvesTo": [],
+    "habitats": [
+      "forest"
+    ]
+  },
+  {
+    "id": 90,
+    "nameZh": "大舌贝",
+    "nameEn": "Shellder",
+    "genusZh": "双壳贝宝可梦",
+    "flavorTextZh": "壳的硬度超过钻石。 过去，人们会收集壳来做成盾牌。",
+    "types": [
+      "water"
+    ],
+    "captureRate": 190,
+    "baseStats": {
+      "hp": 30,
+      "atk": 65,
+      "def": 100,
+      "spd": 40
+    },
+    "height": 0.3,
+    "weight": 4,
+    "isLegendary": false,
+    "rarity": "common",
+    "familyId": 90,
+    "evolvesTo": [
+      {
+        "id": 91,
+        "candyCost": 50
+      }
+    ],
+    "habitats": [
+      "beach"
+    ]
+  },
+  {
+    "id": 91,
+    "nameZh": "刺甲贝",
+    "nameEn": "Cloyster",
+    "genusZh": "双壳贝宝可梦",
+    "flavorTextZh": "坚硬的外壳连燃烧弹也无法击碎。 壳中的正身至今不明。",
+    "types": [
+      "water",
+      "ice"
+    ],
+    "captureRate": 60,
+    "baseStats": {
+      "hp": 50,
+      "atk": 95,
+      "def": 180,
+      "spd": 70
+    },
+    "height": 1.5,
+    "weight": 132.5,
+    "isLegendary": false,
+    "rarity": "rare",
+    "familyId": 90,
+    "evolvesTo": [],
+    "habitats": [
+      "beach"
+    ]
+  },
+  {
+    "id": 92,
+    "nameZh": "鬼斯",
+    "nameEn": "Gastly",
+    "genusZh": "气体状宝可梦",
+    "flavorTextZh": "如果在已成废墟的 建筑物里亮着怪异的光， 说明那里潜藏着鬼斯。",
+    "types": [
+      "ghost",
+      "poison"
+    ],
+    "captureRate": 190,
+    "baseStats": {
+      "hp": 30,
+      "atk": 35,
+      "def": 30,
+      "spd": 80
+    },
+    "height": 1.3,
+    "weight": 0.1,
+    "isLegendary": false,
+    "rarity": "common",
+    "familyId": 92,
+    "evolvesTo": [
+      {
+        "id": 93,
+        "candyCost": 25
+      }
+    ],
+    "habitats": [
+      "starlight",
+      "forest"
+    ]
+  },
+  {
+    "id": 93,
+    "nameZh": "鬼斯通",
+    "nameEn": "Haunter",
+    "genusZh": "气体状宝可梦",
+    "flavorTextZh": "从阴暗处袭击人类。 如果被其冰冷的舌头舔到， 就会一天天虚弱至死。",
+    "types": [
+      "ghost",
+      "poison"
+    ],
+    "captureRate": 90,
+    "baseStats": {
+      "hp": 45,
+      "atk": 50,
+      "def": 45,
+      "spd": 95
+    },
+    "height": 1.6,
+    "weight": 0.1,
+    "isLegendary": false,
+    "rarity": "rare",
+    "familyId": 92,
+    "evolvesTo": [
+      {
+        "id": 94,
+        "candyCost": 100
+      }
+    ],
+    "habitats": [
+      "starlight",
+      "forest"
+    ]
+  },
+  {
+    "id": 94,
+    "nameZh": "耿鬼",
+    "nameEn": "Gengar",
+    "genusZh": "影子宝可梦",
+    "flavorTextZh": "如果突然被寒气侵袭， 那就是被耿鬼袭击的证据。 没有可逃之法，所以死心吧。",
+    "types": [
+      "ghost",
+      "poison"
+    ],
+    "captureRate": 45,
+    "baseStats": {
+      "hp": 60,
+      "atk": 65,
+      "def": 60,
+      "spd": 110
+    },
+    "height": 1.5,
+    "weight": 40.5,
+    "isLegendary": false,
+    "rarity": "epic",
+    "familyId": 92,
+    "evolvesTo": [],
+    "habitats": [
+      "starlight",
+      "forest"
+    ]
+  },
+  {
+    "id": 95,
+    "nameZh": "大岩蛇",
+    "nameEn": "Onix",
+    "genusZh": "岩蛇宝可梦",
+    "flavorTextZh": "以惊人之势钻地觅食。在它 通过之后形成的洞穴会 被地鼠们当作自己的住处。",
+    "types": [
+      "rock",
+      "ground"
+    ],
+    "captureRate": 45,
+    "baseStats": {
+      "hp": 35,
+      "atk": 45,
+      "def": 160,
+      "spd": 70
+    },
+    "height": 8.8,
+    "weight": 210,
+    "isLegendary": false,
+    "rarity": "epic",
+    "familyId": 95,
+    "evolvesTo": [],
+    "habitats": [
+      "mountain"
+    ]
+  },
+  {
+    "id": 96,
+    "nameZh": "催眠貘",
+    "nameEn": "Drowzee",
+    "genusZh": "催眠宝可梦",
+    "flavorTextZh": "吞食梦来生存的宝可梦。 被认为与食梦梦和梦梦蚀 有着共同的祖先。",
+    "types": [
+      "psychic"
+    ],
+    "captureRate": 190,
+    "baseStats": {
+      "hp": 60,
+      "atk": 48,
+      "def": 45,
+      "spd": 42
+    },
+    "height": 1,
+    "weight": 32.4,
+    "isLegendary": false,
+    "rarity": "common",
+    "familyId": 96,
+    "evolvesTo": [
+      {
+        "id": 97,
+        "candyCost": 50
+      }
+    ],
+    "habitats": [
+      "starlight"
+    ]
+  },
+  {
+    "id": 97,
+    "nameZh": "引梦貘人",
+    "nameEn": "Hypno",
+    "genusZh": "催眠宝可梦",
+    "flavorTextZh": "是非常危险的宝可梦， 但祈求良好睡眠的人们 称其为救世主。",
+    "types": [
+      "psychic"
+    ],
+    "captureRate": 75,
+    "baseStats": {
+      "hp": 85,
+      "atk": 73,
+      "def": 70,
+      "spd": 67
+    },
+    "height": 1.6,
+    "weight": 75.6,
+    "isLegendary": false,
+    "rarity": "rare",
+    "familyId": 96,
+    "evolvesTo": [],
+    "habitats": [
+      "starlight"
+    ]
+  },
+  {
+    "id": 98,
+    "nameZh": "大钳蟹",
+    "nameEn": "Krabby",
+    "genusZh": "清水蟹宝可梦",
+    "flavorTextZh": "钳子是它强悍的武器，但在 攻击时钳子偶尔会脱落。 脱落后很快会长出新的来。",
+    "types": [
+      "water"
+    ],
+    "captureRate": 225,
+    "baseStats": {
+      "hp": 30,
+      "atk": 105,
+      "def": 90,
+      "spd": 50
+    },
+    "height": 0.4,
+    "weight": 6.5,
+    "isLegendary": false,
+    "rarity": "common",
+    "familyId": 98,
+    "evolvesTo": [
+      {
+        "id": 99,
+        "candyCost": 50
+      }
+    ],
+    "habitats": [
+      "beach"
+    ]
+  },
+  {
+    "id": 99,
+    "nameZh": "巨钳蟹",
+    "nameEn": "Kingler",
+    "genusZh": "钳子宝可梦",
+    "flavorTextZh": "一边的钳子很是巨大， 虽说硬如钢铁还拥有 １万马力，但还是太重了。",
+    "types": [
+      "water"
+    ],
+    "captureRate": 60,
+    "baseStats": {
+      "hp": 55,
+      "atk": 130,
+      "def": 115,
+      "spd": 75
+    },
+    "height": 1.3,
+    "weight": 60,
+    "isLegendary": false,
+    "rarity": "rare",
+    "familyId": 98,
+    "evolvesTo": [],
+    "habitats": [
+      "beach"
+    ]
+  },
+  {
+    "id": 100,
+    "nameZh": "霹雳电球",
+    "nameEn": "Voltorb",
+    "genusZh": "球宝可梦",
+    "flavorTextZh": "据说它与精灵球相似的外形 其实是它的保护色，但它 很容易自爆这一点也出人意料。",
+    "types": [
+      "electric"
+    ],
+    "captureRate": 190,
+    "baseStats": {
+      "hp": 40,
+      "atk": 30,
+      "def": 50,
+      "spd": 100
+    },
+    "height": 0.5,
+    "weight": 10.4,
+    "isLegendary": false,
+    "rarity": "common",
+    "familyId": 100,
+    "evolvesTo": [
+      {
+        "id": 101,
+        "candyCost": 50
+      }
+    ],
+    "habitats": [
+      "meadow"
+    ]
+  },
+  {
+    "id": 101,
+    "nameZh": "顽皮雷弹",
+    "nameEn": "Electrode",
+    "genusZh": "球宝可梦",
+    "flavorTextZh": "只要受到一点撞击， 就会由于体内的 电能溢出导致爆炸。",
+    "types": [
+      "electric"
+    ],
+    "captureRate": 60,
+    "baseStats": {
+      "hp": 60,
+      "atk": 50,
+      "def": 70,
+      "spd": 150
+    },
+    "height": 1.2,
+    "weight": 66.6,
+    "isLegendary": false,
+    "rarity": "rare",
+    "familyId": 100,
+    "evolvesTo": [],
+    "habitats": [
+      "meadow"
+    ]
+  },
+  {
+    "id": 102,
+    "nameZh": "蛋蛋",
+    "nameEn": "Exeggcute",
+    "genusZh": "蛋宝可梦",
+    "flavorTextZh": "用心灵感应与伙伴交流。 据说兼有植物与某种别的遗传基因。",
+    "types": [
+      "grass",
+      "psychic"
+    ],
+    "captureRate": 90,
+    "baseStats": {
+      "hp": 60,
+      "atk": 40,
+      "def": 80,
+      "spd": 40
+    },
+    "height": 0.4,
+    "weight": 2.5,
+    "isLegendary": false,
+    "rarity": "rare",
+    "familyId": 102,
+    "evolvesTo": [
+      {
+        "id": 103,
+        "candyCost": 50
+      }
+    ],
+    "habitats": [
+      "meadow",
+      "forest",
+      "starlight"
+    ]
+  },
+  {
+    "id": 103,
+    "nameZh": "椰蛋树",
+    "nameEn": "Exeggutor",
+    "genusZh": "椰子宝可梦",
+    "flavorTextZh": "各个脑袋里有各自的思想， 通过心灵感应来交谈， 决定大家要做什么。",
+    "types": [
+      "grass",
+      "psychic"
+    ],
+    "captureRate": 45,
+    "baseStats": {
+      "hp": 95,
+      "atk": 95,
+      "def": 85,
+      "spd": 55
+    },
+    "height": 2,
+    "weight": 120,
+    "isLegendary": false,
+    "rarity": "epic",
+    "familyId": 102,
+    "evolvesTo": [],
+    "habitats": [
+      "meadow",
+      "forest",
+      "starlight"
+    ]
+  },
+  {
+    "id": 104,
+    "nameZh": "卡拉卡拉",
+    "nameEn": "Cubone",
+    "genusZh": "孤独宝可梦",
+    "flavorTextZh": "想起与自己天人永隔的母亲 而大声哭泣。被听到声音的 秃鹰娜从空中袭击。",
+    "types": [
+      "ground"
+    ],
+    "captureRate": 190,
+    "baseStats": {
+      "hp": 50,
+      "atk": 50,
+      "def": 95,
+      "spd": 35
+    },
+    "height": 0.4,
+    "weight": 6.5,
+    "isLegendary": false,
+    "rarity": "common",
+    "familyId": 104,
+    "evolvesTo": [
+      {
+        "id": 105,
+        "candyCost": 50
+      }
+    ],
+    "habitats": [
+      "mountain"
+    ]
+  },
+  {
+    "id": 105,
+    "nameZh": "嘎啦嘎啦",
+    "nameEn": "Marowak",
+    "genusZh": "爱骨宝可梦",
+    "flavorTextZh": "原本因体弱而很胆小。 进化后变成了挥舞着骨头的粗暴性格。",
+    "types": [
+      "ground"
+    ],
+    "captureRate": 75,
+    "baseStats": {
+      "hp": 60,
+      "atk": 80,
+      "def": 110,
+      "spd": 45
+    },
+    "height": 1,
+    "weight": 45,
+    "isLegendary": false,
+    "rarity": "rare",
+    "familyId": 104,
+    "evolvesTo": [],
+    "habitats": [
+      "mountain"
+    ]
+  },
+  {
+    "id": 106,
+    "nameZh": "飞腿郎",
+    "nameEn": "Hitmonlee",
+    "genusZh": "踢腿宝可梦",
+    "flavorTextZh": "在踢中敌人的瞬间， 脚底会变得像钻石般坚硬， 将对手踢成碎片。",
+    "types": [
+      "fighting"
+    ],
+    "captureRate": 45,
+    "baseStats": {
+      "hp": 50,
+      "atk": 120,
+      "def": 53,
+      "spd": 87
+    },
+    "height": 1.5,
+    "weight": 49.8,
+    "isLegendary": false,
+    "rarity": "epic",
+    "familyId": 106,
+    "evolvesTo": [],
+    "habitats": [
+      "mountain"
+    ]
+  },
+  {
+    "id": 107,
+    "nameZh": "快拳郎",
+    "nameEn": "Hitmonchan",
+    "genusZh": "拳击宝可梦",
+    "flavorTextZh": "它的拳击好似钻头一般！ 在它的攻击之下，哪怕是 水泥墙也会被钻出洞来。",
+    "types": [
+      "fighting"
+    ],
+    "captureRate": 45,
+    "baseStats": {
+      "hp": 50,
+      "atk": 105,
+      "def": 79,
+      "spd": 76
+    },
+    "height": 1.4,
+    "weight": 50.2,
+    "isLegendary": false,
+    "rarity": "epic",
+    "familyId": 107,
+    "evolvesTo": [],
+    "habitats": [
+      "mountain"
+    ]
+  },
+  {
+    "id": 108,
+    "nameZh": "大舌头",
+    "nameEn": "Lickitung",
+    "genusZh": "舔舔宝可梦",
+    "flavorTextZh": "不管是什么，都会用长舌头去舔舔看。 被舔到的部位如果放着不管 就会红肿发炎。",
+    "types": [
+      "normal"
+    ],
+    "captureRate": 45,
+    "baseStats": {
+      "hp": 90,
+      "atk": 55,
+      "def": 75,
+      "spd": 30
+    },
+    "height": 1.2,
+    "weight": 65.5,
+    "isLegendary": false,
+    "rarity": "epic",
+    "familyId": 108,
+    "evolvesTo": [],
+    "habitats": [
+      "meadow"
+    ]
+  },
+  {
+    "id": 109,
+    "nameZh": "瓦斯弹",
+    "nameEn": "Koffing",
+    "genusZh": "毒气宝可梦",
+    "flavorTextZh": "在炎热的地方，它体内的 气体会由于膨胀而产生 爆炸的危险，需要注意。",
+    "types": [
+      "poison"
+    ],
+    "captureRate": 190,
+    "baseStats": {
+      "hp": 40,
+      "atk": 65,
+      "def": 95,
+      "spd": 35
+    },
+    "height": 0.6,
+    "weight": 1,
+    "isLegendary": false,
+    "rarity": "common",
+    "familyId": 109,
+    "evolvesTo": [
+      {
+        "id": 110,
+        "candyCost": 50
+      }
+    ],
+    "habitats": [
+      "forest"
+    ]
+  },
+  {
+    "id": 110,
+    "nameZh": "双弹瓦斯",
+    "nameEn": "Weezing",
+    "genusZh": "毒气宝可梦",
+    "flavorTextZh": "它要靠吸收垃圾 里的毒气、细菌和 灰尘来维持生命。",
+    "types": [
+      "poison"
+    ],
+    "captureRate": 60,
+    "baseStats": {
+      "hp": 65,
+      "atk": 90,
+      "def": 120,
+      "spd": 60
+    },
+    "height": 1.2,
+    "weight": 9.5,
+    "isLegendary": false,
+    "rarity": "rare",
+    "familyId": 109,
+    "evolvesTo": [],
+    "habitats": [
+      "forest"
+    ]
+  },
+  {
+    "id": 111,
+    "nameZh": "独角犀牛",
+    "nameEn": "Rhyhorn",
+    "genusZh": "尖尖宝可梦",
+    "flavorTextZh": "单细胞的脑子只能思考 一件事情。一旦它开始猛撞， 直到睡着前都不会停止。",
+    "types": [
+      "ground",
+      "rock"
+    ],
+    "captureRate": 120,
+    "baseStats": {
+      "hp": 80,
+      "atk": 85,
+      "def": 95,
+      "spd": 25
+    },
+    "height": 1,
+    "weight": 115,
+    "isLegendary": false,
+    "rarity": "uncommon",
+    "familyId": 111,
+    "evolvesTo": [
+      {
+        "id": 112,
+        "candyCost": 50
+      }
+    ],
+    "habitats": [
+      "mountain"
+    ]
+  },
+  {
+    "id": 112,
+    "nameZh": "钻角犀兽",
+    "nameEn": "Rhydon",
+    "genusZh": "钻锥宝可梦",
+    "flavorTextZh": "可以只用后腿行走，智力也 发达了许多。像盔甲一样的 皮肤可以抵挡住岩浆。",
+    "types": [
+      "ground",
+      "rock"
+    ],
+    "captureRate": 60,
+    "baseStats": {
+      "hp": 105,
+      "atk": 130,
+      "def": 120,
+      "spd": 40
+    },
+    "height": 1.9,
+    "weight": 120,
+    "isLegendary": false,
+    "rarity": "rare",
+    "familyId": 111,
+    "evolvesTo": [],
+    "habitats": [
+      "mountain"
+    ]
+  },
+  {
+    "id": 113,
+    "nameZh": "吉利蛋",
+    "nameEn": "Chansey",
+    "genusZh": "蛋宝可梦",
+    "flavorTextZh": "吉利蛋生下的蛋饱含丰富的营养。 是许多宝可梦非常爱吃的东西。",
+    "types": [
+      "normal"
+    ],
+    "captureRate": 30,
+    "baseStats": {
+      "hp": 250,
+      "atk": 5,
+      "def": 5,
+      "spd": 50
+    },
+    "height": 1.1,
+    "weight": 34.6,
+    "isLegendary": false,
+    "rarity": "epic",
+    "familyId": 113,
+    "evolvesTo": [],
+    "habitats": [
+      "meadow"
+    ]
+  },
+  {
+    "id": 114,
+    "nameZh": "蔓藤怪",
+    "nameEn": "Tangela",
+    "genusZh": "藤蔓状宝可梦",
+    "flavorTextZh": "全身被蓝色的蔓藤覆盖， 真面目不为人知。据说， 它的蔓藤会持续不断地生长。",
+    "types": [
+      "grass"
+    ],
+    "captureRate": 45,
+    "baseStats": {
+      "hp": 65,
+      "atk": 55,
+      "def": 115,
+      "spd": 60
+    },
+    "height": 1,
+    "weight": 35,
+    "isLegendary": false,
+    "rarity": "epic",
+    "familyId": 114,
+    "evolvesTo": [],
+    "habitats": [
+      "meadow",
+      "forest"
+    ]
+  },
+  {
+    "id": 115,
+    "nameZh": "袋兽",
+    "nameEn": "Kangaskhan",
+    "genusZh": "亲子宝可梦",
+    "flavorTextZh": "袋兽的母爱很深。 如果是为了守护自己的孩子， 据说连死都毫不畏惧。",
+    "types": [
+      "normal"
+    ],
+    "captureRate": 45,
+    "baseStats": {
+      "hp": 105,
+      "atk": 95,
+      "def": 80,
+      "spd": 90
+    },
+    "height": 2.2,
+    "weight": 80,
+    "isLegendary": false,
+    "rarity": "epic",
+    "familyId": 115,
+    "evolvesTo": [],
+    "habitats": [
+      "meadow"
+    ]
+  },
+  {
+    "id": 116,
+    "nameZh": "墨海马",
+    "nameEn": "Horsea",
+    "genusZh": "龙宝可梦",
+    "flavorTextZh": "在感到危险时会从 嘴里用力地喷出水 或者特殊的墨汁。",
+    "types": [
+      "water"
+    ],
+    "captureRate": 225,
+    "baseStats": {
+      "hp": 30,
+      "atk": 40,
+      "def": 70,
+      "spd": 60
+    },
+    "height": 0.4,
+    "weight": 8,
+    "isLegendary": false,
+    "rarity": "common",
+    "familyId": 116,
+    "evolvesTo": [
+      {
+        "id": 117,
+        "candyCost": 50
+      }
+    ],
+    "habitats": [
+      "beach"
+    ]
+  },
+  {
+    "id": 117,
+    "nameZh": "海刺龙",
+    "nameEn": "Seadra",
+    "genusZh": "龙宝可梦",
+    "flavorTextZh": "摸它的背鳍会导致麻痹。 为了避免在睡觉时被水冲走， 它会用尾巴缠住珊瑚。",
+    "types": [
+      "water"
+    ],
+    "captureRate": 75,
+    "baseStats": {
+      "hp": 55,
+      "atk": 65,
+      "def": 95,
+      "spd": 85
+    },
+    "height": 1.2,
+    "weight": 25,
+    "isLegendary": false,
+    "rarity": "rare",
+    "familyId": 116,
+    "evolvesTo": [],
+    "habitats": [
+      "beach"
+    ]
+  },
+  {
+    "id": 118,
+    "nameZh": "角金鱼",
+    "nameEn": "Goldeen",
+    "genusZh": "金鱼宝可梦",
+    "flavorTextZh": "天气变得暖和之后， 就会成群结队溯流而上。 那画面正如告知春天的风景诗。",
+    "types": [
+      "water"
+    ],
+    "captureRate": 225,
+    "baseStats": {
+      "hp": 45,
+      "atk": 67,
+      "def": 60,
+      "spd": 63
+    },
+    "height": 0.6,
+    "weight": 15,
+    "isLegendary": false,
+    "rarity": "common",
+    "familyId": 118,
+    "evolvesTo": [
+      {
+        "id": 119,
+        "candyCost": 50
+      }
+    ],
+    "habitats": [
+      "beach"
+    ]
+  },
+  {
+    "id": 119,
+    "nameZh": "金鱼王",
+    "nameEn": "Seaking",
+    "genusZh": "金鱼宝可梦",
+    "flavorTextZh": "凉飕飕的时候，全身就会 晕染成鲜红色。那样子正如 令人感觉到秋意的风景诗。",
+    "types": [
+      "water"
+    ],
+    "captureRate": 60,
+    "baseStats": {
+      "hp": 80,
+      "atk": 92,
+      "def": 65,
+      "spd": 68
+    },
+    "height": 1.3,
+    "weight": 39,
+    "isLegendary": false,
+    "rarity": "rare",
+    "familyId": 118,
+    "evolvesTo": [],
+    "habitats": [
+      "beach"
+    ]
+  },
+  {
+    "id": 120,
+    "nameZh": "海星星",
+    "nameEn": "Staryu",
+    "genusZh": "星形宝可梦",
+    "flavorTextZh": "大多在海边栖息。 夜幕降临时，身体的正中 会闪耀出怪异的红色。",
+    "types": [
+      "water"
+    ],
+    "captureRate": 225,
+    "baseStats": {
+      "hp": 30,
+      "atk": 45,
+      "def": 55,
+      "spd": 85
+    },
+    "height": 0.8,
+    "weight": 34.5,
+    "isLegendary": false,
+    "rarity": "common",
+    "familyId": 120,
+    "evolvesTo": [
+      {
+        "id": 121,
+        "candyCost": 50
+      }
+    ],
+    "habitats": [
+      "beach"
+    ]
+  },
+  {
+    "id": 121,
+    "nameZh": "宝石海星",
+    "nameEn": "Starmie",
+    "genusZh": "谜宝可梦",
+    "flavorTextZh": "据说会从闪着光的内核 收发神秘的电波。 靠近的话可能会头痛。",
+    "types": [
+      "water",
+      "psychic"
+    ],
+    "captureRate": 60,
+    "baseStats": {
+      "hp": 60,
+      "atk": 75,
+      "def": 85,
+      "spd": 115
+    },
+    "height": 1.1,
+    "weight": 80,
+    "isLegendary": false,
+    "rarity": "rare",
+    "familyId": 120,
+    "evolvesTo": [],
+    "habitats": [
+      "beach",
+      "starlight"
+    ]
+  },
+  {
+    "id": 122,
+    "nameZh": "魔墙人偶",
+    "nameEn": "Mr-mime",
+    "genusZh": "屏障宝可梦",
+    "flavorTextZh": "有着非凡的默剧表演实力。 在你看入迷的时候，不知不觉间 就会出现一面真正的墙壁。",
+    "types": [
+      "psychic",
+      "fairy"
+    ],
+    "captureRate": 45,
+    "baseStats": {
+      "hp": 40,
+      "atk": 45,
+      "def": 65,
+      "spd": 90
+    },
+    "height": 1.3,
+    "weight": 54.5,
+    "isLegendary": false,
+    "rarity": "epic",
+    "familyId": 122,
+    "evolvesTo": [],
+    "habitats": [
+      "starlight",
+      "meadow"
+    ]
+  },
+  {
+    "id": 123,
+    "nameZh": "飞天螳螂",
+    "nameEn": "Scyther",
+    "genusZh": "螳螂宝可梦",
+    "flavorTextZh": "以忍者般敏捷的动作令猎物感到迷惑。 然后趁对方麻痹大意的一瞬间 用镰刀将其切碎。",
+    "types": [
+      "bug",
+      "flying"
+    ],
+    "captureRate": 45,
+    "baseStats": {
+      "hp": 70,
+      "atk": 110,
+      "def": 80,
+      "spd": 105
+    },
+    "height": 1.5,
+    "weight": 56,
+    "isLegendary": false,
+    "rarity": "epic",
+    "familyId": 123,
+    "evolvesTo": [],
+    "habitats": [
+      "forest",
+      "starlight"
+    ]
+  },
+  {
+    "id": 124,
+    "nameZh": "迷唇姐",
+    "nameEn": "Jynx",
+    "genusZh": "人形宝可梦",
+    "flavorTextZh": "会按独特的节奏扭动腰部。 栖息在阿罗拉的迷唇姐， 那动作更是妙不可言。",
+    "types": [
+      "ice",
+      "psychic"
+    ],
+    "captureRate": 45,
+    "baseStats": {
+      "hp": 65,
+      "atk": 50,
+      "def": 35,
+      "spd": 95
+    },
+    "height": 1.4,
+    "weight": 40.6,
+    "isLegendary": false,
+    "rarity": "epic",
+    "familyId": 124,
+    "evolvesTo": [],
+    "habitats": [
+      "beach",
+      "starlight"
+    ]
+  },
+  {
+    "id": 125,
+    "nameZh": "电击兽",
+    "nameEn": "Electabuzz",
+    "genusZh": "电击宝可梦",
+    "flavorTextZh": "突发的停电，有一半 是因为电击兽聚集在发电厂 胡乱吞食电力造成的。",
+    "types": [
+      "electric"
+    ],
+    "captureRate": 45,
+    "baseStats": {
+      "hp": 65,
+      "atk": 83,
+      "def": 57,
+      "spd": 105
+    },
+    "height": 1.1,
+    "weight": 30,
+    "isLegendary": false,
+    "rarity": "epic",
+    "familyId": 125,
+    "evolvesTo": [],
+    "habitats": [
+      "meadow"
+    ]
+  },
+  {
+    "id": 126,
+    "nameZh": "鸭嘴火兽",
+    "nameEn": "Magmar",
+    "genusZh": "吐火宝可梦",
+    "flavorTextZh": "感到疲劳时就跳入火山口， 浸泡在熔岩中让身体解乏。 全身以１２００度燃烧着。",
+    "types": [
+      "fire"
+    ],
+    "captureRate": 45,
+    "baseStats": {
+      "hp": 65,
+      "atk": 95,
+      "def": 57,
+      "spd": 93
+    },
+    "height": 1.3,
+    "weight": 44.5,
+    "isLegendary": false,
+    "rarity": "epic",
+    "familyId": 126,
+    "evolvesTo": [],
+    "habitats": [
+      "mountain"
+    ]
+  },
+  {
+    "id": 127,
+    "nameZh": "凯罗斯",
+    "nameEn": "Pinsir",
+    "genusZh": "锹形虫宝可梦",
+    "flavorTextZh": "用长长的角把对手夹住， 就这么把对方夹成两半。 非常强大，但很害怕寒冷。",
+    "types": [
+      "bug"
+    ],
+    "captureRate": 45,
+    "baseStats": {
+      "hp": 65,
+      "atk": 125,
+      "def": 100,
+      "spd": 85
+    },
+    "height": 1.5,
+    "weight": 55,
+    "isLegendary": false,
+    "rarity": "epic",
+    "familyId": 127,
+    "evolvesTo": [],
+    "habitats": [
+      "forest"
+    ]
+  },
+  {
+    "id": 128,
+    "nameZh": "肯泰罗",
+    "nameEn": "Tauros",
+    "genusZh": "暴牛宝可梦",
+    "flavorTextZh": "在世界各地都有骑着肯泰罗 生活的历史，但这一切的开端 据说是在阿罗拉。",
+    "types": [
+      "normal"
+    ],
+    "captureRate": 45,
+    "baseStats": {
+      "hp": 75,
+      "atk": 100,
+      "def": 95,
+      "spd": 110
+    },
+    "height": 1.4,
+    "weight": 88.4,
+    "isLegendary": false,
+    "rarity": "epic",
+    "familyId": 128,
+    "evolvesTo": [],
+    "habitats": [
+      "meadow"
+    ]
+  },
+  {
+    "id": 129,
+    "nameZh": "鲤鱼王",
+    "nameEn": "Magikarp",
+    "genusZh": "鱼宝可梦",
+    "flavorTextZh": "力量很弱，派不上用场， 但就只有繁殖力惊人。 多得简直要看腻了。",
+    "types": [
+      "water"
+    ],
+    "captureRate": 255,
+    "baseStats": {
+      "hp": 20,
+      "atk": 10,
+      "def": 55,
+      "spd": 80
+    },
+    "height": 0.9,
+    "weight": 10,
+    "isLegendary": false,
+    "rarity": "common",
+    "familyId": 129,
+    "evolvesTo": [
+      {
+        "id": 130,
+        "candyCost": 100
+      }
+    ],
+    "habitats": [
+      "beach"
+    ]
+  },
+  {
+    "id": 130,
+    "nameZh": "暴鲤龙",
+    "nameEn": "Gyarados",
+    "genusZh": "凶恶宝可梦",
+    "flavorTextZh": "据说，让暴鲤龙怒火中烧的 某个街镇在一晚上就被燃烧殆尽， 然后便消失无踪了。",
+    "types": [
+      "water",
+      "flying"
+    ],
+    "captureRate": 45,
+    "baseStats": {
+      "hp": 95,
+      "atk": 125,
+      "def": 79,
+      "spd": 81
+    },
+    "height": 6.5,
+    "weight": 235,
+    "isLegendary": false,
+    "rarity": "epic",
+    "familyId": 129,
+    "evolvesTo": [],
+    "habitats": [
+      "beach",
+      "starlight"
+    ]
+  },
+  {
+    "id": 131,
+    "nameZh": "拉普拉斯",
+    "nameEn": "Lapras",
+    "genusZh": "乘载宝可梦",
+    "flavorTextZh": "拥有很高的智商，理解人类的语言。 心情好的时候会用美妙的声音唱歌。",
+    "types": [
+      "water",
+      "ice"
+    ],
+    "captureRate": 45,
+    "baseStats": {
+      "hp": 130,
+      "atk": 85,
+      "def": 80,
+      "spd": 60
+    },
+    "height": 2.5,
+    "weight": 220,
+    "isLegendary": false,
+    "rarity": "epic",
+    "familyId": 131,
+    "evolvesTo": [],
+    "habitats": [
+      "beach"
+    ]
+  },
+  {
+    "id": 132,
+    "nameZh": "百变怪",
+    "nameEn": "Ditto",
+    "genusZh": "变身宝可梦",
+    "flavorTextZh": "通过重组细胞让自己样子变得 和眼前的对手一模一样。 相似度依个体而有所不同。",
+    "types": [
+      "normal"
+    ],
+    "captureRate": 35,
+    "baseStats": {
+      "hp": 48,
+      "atk": 48,
+      "def": 48,
+      "spd": 48
+    },
+    "height": 0.3,
+    "weight": 4,
+    "isLegendary": false,
+    "rarity": "epic",
+    "familyId": 132,
+    "evolvesTo": [],
+    "habitats": [
+      "meadow"
+    ]
+  },
+  {
+    "id": 133,
+    "nameZh": "伊布",
+    "nameEn": "Eevee",
+    "genusZh": "进化宝可梦",
+    "flavorTextZh": "拥有不平衡性外加不稳定的 遗传基因，因而蕴含着各种 各样的进化可能性。",
+    "types": [
+      "normal"
+    ],
+    "captureRate": 45,
+    "baseStats": {
+      "hp": 55,
+      "atk": 55,
+      "def": 50,
+      "spd": 55
+    },
+    "height": 0.3,
+    "weight": 6.5,
+    "isLegendary": false,
+    "rarity": "rare",
+    "familyId": 133,
+    "evolvesTo": [
+      {
+        "id": 134,
+        "candyCost": 50
+      },
+      {
+        "id": 135,
+        "candyCost": 50
+      },
+      {
+        "id": 136,
+        "candyCost": 50
+      }
+    ],
+    "habitats": [
+      "meadow"
+    ]
+  },
+  {
+    "id": 134,
+    "nameZh": "水伊布",
+    "nameEn": "Vaporeon",
+    "genusZh": "吐泡宝可梦",
+    "flavorTextZh": "细胞构造与水分子非常相似。 在水边栖息，所以有时候 会被错认为是人鱼。",
+    "types": [
+      "water"
+    ],
+    "captureRate": 45,
+    "baseStats": {
+      "hp": 130,
+      "atk": 65,
+      "def": 60,
+      "spd": 65
+    },
+    "height": 1,
+    "weight": 29,
+    "isLegendary": false,
+    "rarity": "epic",
+    "familyId": 133,
+    "evolvesTo": [],
+    "habitats": [
+      "beach"
+    ]
+  },
+  {
+    "id": 135,
+    "nameZh": "雷伊布",
+    "nameEn": "Jolteon",
+    "genusZh": "雷宝可梦",
+    "flavorTextZh": "喷出大约１００００伏特的电力。 因为相当神经质，所以要与它 变得亲密是非常困难的。",
+    "types": [
+      "electric"
+    ],
+    "captureRate": 45,
+    "baseStats": {
+      "hp": 65,
+      "atk": 65,
+      "def": 60,
+      "spd": 130
+    },
+    "height": 0.8,
+    "weight": 24.5,
+    "isLegendary": false,
+    "rarity": "epic",
+    "familyId": 133,
+    "evolvesTo": [],
+    "habitats": [
+      "meadow",
+      "starlight"
+    ]
+  },
+  {
+    "id": 136,
+    "nameZh": "火伊布",
+    "nameEn": "Flareon",
+    "genusZh": "火宝可梦",
+    "flavorTextZh": "如果寻获树果或是捉到猎物， 就会喷出火焰将其烤至完全熟透， 之后大口大口吃掉。",
+    "types": [
+      "fire"
+    ],
+    "captureRate": 45,
+    "baseStats": {
+      "hp": 65,
+      "atk": 130,
+      "def": 60,
+      "spd": 65
+    },
+    "height": 0.9,
+    "weight": 25,
+    "isLegendary": false,
+    "rarity": "epic",
+    "familyId": 133,
+    "evolvesTo": [],
+    "habitats": [
+      "mountain"
+    ]
+  },
+  {
+    "id": 137,
+    "nameZh": "多边兽",
+    "nameEn": "Porygon",
+    "genusZh": "虚拟宝可梦",
+    "flavorTextZh": "大约２０年前， 集当时的科学力量于一身， 创造出来的人工宝可梦。",
+    "types": [
+      "normal"
+    ],
+    "captureRate": 45,
+    "baseStats": {
+      "hp": 65,
+      "atk": 60,
+      "def": 70,
+      "spd": 40
+    },
+    "height": 0.8,
+    "weight": 36.5,
+    "isLegendary": false,
+    "rarity": "epic",
+    "familyId": 137,
+    "evolvesTo": [],
+    "habitats": [
+      "meadow",
+      "starlight"
+    ]
+  },
+  {
+    "id": 138,
+    "nameZh": "菊石兽",
+    "nameEn": "Omanyte",
+    "genusZh": "漩涡宝可梦",
+    "flavorTextZh": "生活在古代海洋中的宝可梦。 好像曾是始祖大鸟的食物， 发现过带有齿痕的化石。",
+    "types": [
+      "rock",
+      "water"
+    ],
+    "captureRate": 45,
+    "baseStats": {
+      "hp": 35,
+      "atk": 40,
+      "def": 100,
+      "spd": 35
+    },
+    "height": 0.4,
+    "weight": 7.5,
+    "isLegendary": false,
+    "rarity": "epic",
+    "familyId": 138,
+    "evolvesTo": [
+      {
+        "id": 139,
+        "candyCost": 50
+      }
+    ],
+    "habitats": [
+      "mountain",
+      "beach"
+    ]
+  },
+  {
+    "id": 139,
+    "nameZh": "多刺菊石兽",
+    "nameEn": "Omastar",
+    "genusZh": "漩涡宝可梦",
+    "flavorTextZh": "被认为是由于身上沉重的壳 而灭绝的古代宝可梦。 好像是章鱼桶的远祖。",
+    "types": [
+      "rock",
+      "water"
+    ],
+    "captureRate": 45,
+    "baseStats": {
+      "hp": 70,
+      "atk": 60,
+      "def": 125,
+      "spd": 55
+    },
+    "height": 1,
+    "weight": 35,
+    "isLegendary": false,
+    "rarity": "epic",
+    "familyId": 138,
+    "evolvesTo": [],
+    "habitats": [
+      "mountain",
+      "beach"
+    ]
+  },
+  {
+    "id": 140,
+    "nameZh": "化石盔",
+    "nameEn": "Kabuto",
+    "genusZh": "甲壳宝可梦",
+    "flavorTextZh": "３亿年前繁衍兴旺的宝可梦。 据说在某些地区，至今仍能 偶尔看见活着的化石盔。",
+    "types": [
+      "rock",
+      "water"
+    ],
+    "captureRate": 45,
+    "baseStats": {
+      "hp": 30,
+      "atk": 80,
+      "def": 90,
+      "spd": 55
+    },
+    "height": 0.5,
+    "weight": 11.5,
+    "isLegendary": false,
+    "rarity": "epic",
+    "familyId": 140,
+    "evolvesTo": [
+      {
+        "id": 141,
+        "candyCost": 50
+      }
+    ],
+    "habitats": [
+      "mountain",
+      "beach"
+    ]
+  },
+  {
+    "id": 141,
+    "nameZh": "镰刀盔",
+    "nameEn": "Kabutops",
+    "genusZh": "甲壳宝可梦",
+    "flavorTextZh": "为了在陆地上也能活动， 身体开始了演化， 但没等演化完，它就灭绝了。",
+    "types": [
+      "rock",
+      "water"
+    ],
+    "captureRate": 45,
+    "baseStats": {
+      "hp": 60,
+      "atk": 115,
+      "def": 105,
+      "spd": 80
+    },
+    "height": 1.3,
+    "weight": 40.5,
+    "isLegendary": false,
+    "rarity": "epic",
+    "familyId": 140,
+    "evolvesTo": [],
+    "habitats": [
+      "mountain",
+      "beach"
+    ]
+  },
+  {
+    "id": 142,
+    "nameZh": "化石翼龙",
+    "nameEn": "Aerodactyl",
+    "genusZh": "化石宝可梦",
+    "flavorTextZh": "恐龙时代的宝可梦。 用锯子一样的牙齿 将猎物撕碎后吞食。",
+    "types": [
+      "rock",
+      "flying"
+    ],
+    "captureRate": 45,
+    "baseStats": {
+      "hp": 80,
+      "atk": 105,
+      "def": 65,
+      "spd": 130
+    },
+    "height": 1.8,
+    "weight": 59,
+    "isLegendary": false,
+    "rarity": "epic",
+    "familyId": 142,
+    "evolvesTo": [],
+    "habitats": [
+      "mountain",
+      "starlight"
+    ]
+  },
+  {
+    "id": 143,
+    "nameZh": "卡比兽",
+    "nameEn": "Snorlax",
+    "genusZh": "瞌睡宝可梦",
+    "flavorTextZh": "据说拥有最强的胃袋。 就连臭臭泥的毒对卡比兽的 舌头来说也只是调味料而已。",
+    "types": [
+      "normal"
+    ],
+    "captureRate": 25,
+    "baseStats": {
+      "hp": 160,
+      "atk": 110,
+      "def": 65,
+      "spd": 30
+    },
+    "height": 2.1,
+    "weight": 460,
+    "isLegendary": false,
+    "rarity": "epic",
+    "familyId": 143,
+    "evolvesTo": [],
+    "habitats": [
+      "meadow",
+      "starlight"
+    ]
+  },
+  {
+    "id": 144,
+    "nameZh": "急冻鸟",
+    "nameEn": "Articuno",
+    "genusZh": "冰冻宝可梦",
+    "flavorTextZh": "传说的鸟宝可梦。它能将 冬日空中的空气中含有的 水分冻结，降下雪花。",
+    "types": [
+      "ice",
+      "flying"
+    ],
+    "captureRate": 3,
+    "baseStats": {
+      "hp": 90,
+      "atk": 85,
+      "def": 100,
+      "spd": 85
+    },
+    "height": 1.7,
+    "weight": 55.4,
+    "isLegendary": true,
+    "rarity": "legendary",
+    "familyId": 144,
+    "evolvesTo": [],
+    "habitats": [
+      "starlight",
+      "mountain"
+    ]
+  },
+  {
+    "id": 145,
+    "nameZh": "闪电鸟",
+    "nameEn": "Zapdos",
+    "genusZh": "电击宝可梦",
+    "flavorTextZh": "当天空黑暗，落雷 不断时，这只传说的 宝可梦就会出现。",
+    "types": [
+      "electric",
+      "flying"
+    ],
+    "captureRate": 3,
+    "baseStats": {
+      "hp": 90,
+      "atk": 90,
+      "def": 85,
+      "spd": 100
+    },
+    "height": 1.6,
+    "weight": 52.6,
+    "isLegendary": true,
+    "rarity": "legendary",
+    "familyId": 145,
+    "evolvesTo": [],
+    "habitats": [
+      "starlight",
+      "meadow"
+    ]
+  },
+  {
+    "id": 146,
+    "nameZh": "火焰鸟",
+    "nameEn": "Moltres",
+    "genusZh": "火焰宝可梦",
+    "flavorTextZh": "传说的鸟宝可梦。当它 挥舞起剧烈燃烧着的双翅， 哪怕是夜空也会被点亮。",
+    "types": [
+      "fire",
+      "flying"
+    ],
+    "captureRate": 3,
+    "baseStats": {
+      "hp": 90,
+      "atk": 100,
+      "def": 90,
+      "spd": 90
+    },
+    "height": 2,
+    "weight": 60,
+    "isLegendary": true,
+    "rarity": "legendary",
+    "familyId": 146,
+    "evolvesTo": [],
+    "habitats": [
+      "starlight",
+      "mountain"
+    ]
+  },
+  {
+    "id": 147,
+    "nameZh": "迷你龙",
+    "nameEn": "Dratini",
+    "genusZh": "龙宝可梦",
+    "flavorTextZh": "通过反复蜕皮一点点长大。 将蜕下的皮鞣制后做成的 靴子是超高级商品。",
+    "types": [
+      "dragon"
+    ],
+    "captureRate": 45,
+    "baseStats": {
+      "hp": 41,
+      "atk": 64,
+      "def": 45,
+      "spd": 50
+    },
+    "height": 1.8,
+    "weight": 3.3,
+    "isLegendary": false,
+    "rarity": "epic",
+    "familyId": 147,
+    "evolvesTo": [
+      {
+        "id": 148,
+        "candyCost": 25
+      }
+    ],
+    "habitats": [
+      "starlight"
+    ]
+  },
+  {
+    "id": 148,
+    "nameZh": "哈克龙",
+    "nameEn": "Dragonair",
+    "genusZh": "龙宝可梦",
+    "flavorTextZh": "据说，在水晶般的珠子里 蕴含着操纵天气的力量。",
+    "types": [
+      "dragon"
+    ],
+    "captureRate": 45,
+    "baseStats": {
+      "hp": 61,
+      "atk": 84,
+      "def": 65,
+      "spd": 70
+    },
+    "height": 4,
+    "weight": 16.5,
+    "isLegendary": false,
+    "rarity": "epic",
+    "familyId": 147,
+    "evolvesTo": [
+      {
+        "id": 149,
+        "candyCost": 100
+      }
+    ],
+    "habitats": [
+      "starlight"
+    ]
+  },
+  {
+    "id": 149,
+    "nameZh": "快龙",
+    "nameEn": "Dragonite",
+    "genusZh": "龙宝可梦",
+    "flavorTextZh": "遇难得救的男人 被带去的那个孤岛， 是曾属于快龙的乐园。",
+    "types": [
+      "dragon",
+      "flying"
+    ],
+    "captureRate": 45,
+    "baseStats": {
+      "hp": 91,
+      "atk": 134,
+      "def": 95,
+      "spd": 80
+    },
+    "height": 2.2,
+    "weight": 210,
+    "isLegendary": false,
+    "rarity": "epic",
+    "familyId": 147,
+    "evolvesTo": [],
+    "habitats": [
+      "starlight"
+    ]
+  },
+  {
+    "id": 150,
+    "nameZh": "超梦",
+    "nameEn": "Mewtwo",
+    "genusZh": "基因宝可梦",
+    "flavorTextZh": "超梦的基因几乎和梦幻 完全一样，但是大小和 性格却迥异得让人吃惊。",
+    "types": [
+      "psychic"
+    ],
+    "captureRate": 3,
+    "baseStats": {
+      "hp": 106,
+      "atk": 110,
+      "def": 90,
+      "spd": 130
+    },
+    "height": 2,
+    "weight": 122,
+    "isLegendary": true,
+    "rarity": "legendary",
+    "familyId": 150,
+    "evolvesTo": [],
+    "habitats": [
+      "starlight"
+    ]
+  },
+  {
+    "id": 151,
+    "nameZh": "梦幻",
+    "nameEn": "Mew",
+    "genusZh": "新种宝可梦",
+    "flavorTextZh": "用显微镜可以看到 它身上极短极细 且密集的体毛。",
+    "types": [
+      "psychic"
+    ],
+    "captureRate": 45,
+    "baseStats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spd": 100
+    },
+    "height": 0.4,
+    "weight": 4,
+    "isLegendary": true,
+    "rarity": "legendary",
+    "familyId": 151,
+    "evolvesTo": [],
+    "habitats": [
+      "starlight"
+    ]
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "name": "Lulu 的宝可梦",
+  "short_name": "Lulu宝可梦",
+  "description": "轻松治愈的宝可梦抓捕与收集游戏",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#38BDF8",
+  "background_color": "#FFFDF7",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
